@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="310" viewBox="0 0 1020 310" role="img">
+  <title>OWASP Top Defense Layers</title>
+  <desc>Defense-in-depth showing WAF/TLS, AuthN/Z + IDOR checks, Validation/Parameterized SQL, Output Encoding/CSP, and Secrets/Audit.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/></marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/></marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#16A34A"/></marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/></marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/></marker>
+    <marker id="uml-triangle" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto"><path d="M 0 1 L 11 6 L 0 11 z" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/></marker>
+    <marker id="uml-diamond" viewBox="0 0 14 10" refX="0" refY="5" markerWidth="12" markerHeight="9" orient="auto"><path d="M 0 5 L 7 1 L 14 5 L 7 9 z" fill="#334155"/></marker>
+    <filter id="shadow" x="-4%" y="-6%" width="108%" height="114%"><feDropShadow dx="0" dy="1" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.06"/></filter>
+  </defs>
+  <rect x="0" y="0" width="1020" height="310" fill="#FFFFFF"/>
+  <text x="510.0" y="34" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#0F172A">Defense-in-Depth Against OWASP Top 10</text>
+  <text x="510.0" y="56" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#475569">Never rely on one control — layer independent barriers across browser, edge, app, and DB</text>
+  <rect x="34" y="118" width="172" height="74" rx="8" fill="#FEF3C7" stroke="#D97706" stroke-width="1.6"/>
+  <text x="120.0" y="151.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#78350F">Edge / TLS</text>
+  <text x="120.0" y="167.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#0F172A">HSTS · WAF · RL</text>
+  <line x1="206" y1="155" x2="228" y2="155" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="228" y="118" width="172" height="74" rx="8" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.6"/>
+  <text x="314.0" y="151.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#7F1D1D">AuthN / AuthZ</text>
+  <text x="314.0" y="167.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#0F172A">JWT · RBAC · IDOR</text>
+  <line x1="400" y1="155" x2="422" y2="155" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="422" y="118" width="172" height="74" rx="8" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.6"/>
+  <text x="508.0" y="151.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1E3A8A">Input / SQL</text>
+  <text x="508.0" y="167.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#0F172A">DTO · Param SQL</text>
+  <line x1="594" y1="155" x2="616" y2="155" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="616" y="118" width="172" height="74" rx="8" fill="#F3E8FF" stroke="#7C3AED" stroke-width="1.6"/>
+  <text x="702.0" y="151.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#4C1D95">Output / DOM</text>
+  <text x="702.0" y="167.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#0F172A">CSP · Escape XSS</text>
+  <line x1="788" y1="155" x2="810" y2="155" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="810" y="118" width="172" height="74" rx="8" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.6"/>
+  <text x="896.0" y="151.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#134E4A">Data / Audit</text>
+  <text x="896.0" y="167.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#0F172A">BCrypt · KMS · Log</text>
+  <text x="510.0" y="300" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#64748B">Broken Access Control (A01) — especially IDOR and missing tenant filters — remains the #1 real-world web API vulnerability.</text>
+</svg>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="350" viewBox="0 0 1020 350" role="img">
+  <title>PostgreSQL MVCC Row Versions and Visibility</title>
+  <desc>Shows multiple row versions with xmin and xmax transaction IDs so concurrent readers see consistent snapshots without blocking writers.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/></marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/></marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#16A34A"/></marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/></marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/></marker>
+    <marker id="uml-triangle" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto"><path d="M 0 1 L 11 6 L 0 11 z" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/></marker>
+    <marker id="uml-diamond" viewBox="0 0 14 10" refX="0" refY="5" markerWidth="12" markerHeight="9" orient="auto"><path d="M 0 5 L 7 1 L 14 5 L 7 9 z" fill="#334155"/></marker>
+    <filter id="shadow" x="-4%" y="-6%" width="108%" height="114%"><feDropShadow dx="0" dy="1" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.06"/></filter>
+  </defs>
+  <rect x="0" y="0" width="1020" height="350" fill="#FFFFFF"/>
+  <text x="510.0" y="34" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#0F172A">PostgreSQL MVCC — Readers Don&#x27;t Block Writers</text>
+  <text x="510.0" y="56" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#475569">UPDATE writes a new tuple version instead of overwriting in place; VACUUM reclaims dead versions</text>
+  <rect x="36" y="80" width="560" height="210" rx="10" fill="#F8FAFC" stroke="#64748B" stroke-width="1.4"/>
+  <text x="48" y="100" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.4" fill="#334155">HEAP PAGE (TABLE: ACCOUNTS, ID = 1)</text>
+  <rect x="62" y="118" width="240" height="82" rx="8" fill="#FEF3C7" stroke="#D97706" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="182.0" y="140.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#78350F">Tuple v1 (balance = 500)</text>
+  <text x="182.0" y="156.0" text-anchor="middle" font-family="Consolas, 'Cascadia Mono', 'Fira Code', Menlo, monospace" font-size="11" fill="#0F172A">xmin = 100  (committed)</text>
+  <text x="182.0" y="171.0" text-anchor="middle" font-family="Consolas, 'Cascadia Mono', 'Fira Code', Menlo, monospace" font-size="11" fill="#0F172A">xmax = 105  (updated!)</text>
+  <text x="182.0" y="186.0" text-anchor="middle" font-family="Consolas, 'Cascadia Mono', 'Fira Code', Menlo, monospace" font-size="11" fill="#0F172A">Visible to Tx &lt; 105</text>
+  <rect x="332" y="118" width="240" height="82" rx="8" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="452.0" y="140.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#14532D">Tuple v2 (balance = 300)</text>
+  <text x="452.0" y="156.0" text-anchor="middle" font-family="Consolas, 'Cascadia Mono', 'Fira Code', Menlo, monospace" font-size="11" fill="#0F172A">xmin = 105  (in progress)</text>
+  <text x="452.0" y="171.0" text-anchor="middle" font-family="Consolas, 'Cascadia Mono', 'Fira Code', Menlo, monospace" font-size="11" fill="#0F172A">xmax = 0    (live tip)</text>
+  <text x="452.0" y="186.0" text-anchor="middle" font-family="Consolas, 'Cascadia Mono', 'Fira Code', Menlo, monospace" font-size="11" fill="#0F172A">Visible only to Tx 105</text>
+  <line x1="302" y1="159" x2="332" y2="159" stroke="#16A34A" stroke-width="1.6" marker-end="url(#arrow-green)"/>
+  <text x="316" y="242" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#475569">Dead tuples stay until autovacuum marks space reusable (bloat risk if long tx stays open!)</text>
+  <rect x="624" y="80" width="360" height="210" rx="10" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.4"/>
+  <text x="636" y="100" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.4" fill="#334155">CONCURRENT SNAPSHOTS</text>
+  <rect x="652" y="118" width="304" height="58" rx="8" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="804.0" y="143.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1E3A8A">Tx 104 (SELECT balance)</text>
+  <text x="804.0" y="159.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A">Reads v1 → 500 (no lock wait!)</text>
+  <rect x="652" y="198" width="304" height="58" rx="8" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="804.0" y="223.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#134E4A">Tx 105 (UPDATE -200)</text>
+  <text x="804.0" y="239.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A">Creates v2; commits atomically</text>
+  <text x="510.0" y="340" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#64748B">Contrast: MySQL InnoDB updates rows in place and keeps OLD versions in an Undo Log (rollback segments).</text>
+</svg>

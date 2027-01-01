@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="350" viewBox="0 0 1060 350" role="img">
+  <title>Spring Boot Browser-to-Database Request Flow</title>
+  <desc>End-to-end HTTP request path through Servlet Filters, SecurityFilterChain, DispatcherServlet, HandlerInterceptor, RestController, Service/Transaction, Repository/JPA, PostgreSQL, and JSON response.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/></marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/></marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#16A34A"/></marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/></marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/></marker>
+    <marker id="uml-triangle" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto"><path d="M 0 1 L 11 6 L 0 11 z" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/></marker>
+    <marker id="uml-diamond" viewBox="0 0 14 10" refX="0" refY="5" markerWidth="12" markerHeight="9" orient="auto"><path d="M 0 5 L 7 1 L 14 5 L 7 9 z" fill="#334155"/></marker>
+    <filter id="shadow" x="-4%" y="-6%" width="108%" height="114%"><feDropShadow dx="0" dy="1" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.06"/></filter>
+  </defs>
+  <rect x="0" y="0" width="1060" height="350" fill="#FFFFFF"/>
+  <text x="530.0" y="34" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#0F172A">Spring Boot — Complete Request-to-Database Flow</text>
+  <text x="530.0" y="56" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#475569">Every layer has one clear job: Security → Routing → Validation → Business/Tx → Persistence → DB</text>
+  <rect x="22" y="118" width="115" height="66" rx="8" fill="#F3E8FF" stroke="#7C3AED" stroke-width="1.6"/>
+  <text x="79.5" y="146.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#4C1D95">Client /</text>
+  <text x="79.5" y="162.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#0F172A">Angular UI</text>
+  <line x1="137" y1="151" x2="151" y2="151" stroke="#334155" stroke-width="1.6" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <rect x="151" y="118" width="115" height="66" rx="8" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.6"/>
+  <text x="208.5" y="146.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#7F1D1D">Servlet &amp;</text>
+  <text x="208.5" y="162.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#0F172A">Security Filters</text>
+  <line x1="266" y1="151" x2="280" y2="151" stroke="#334155" stroke-width="1.6" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <rect x="280" y="118" width="115" height="66" rx="8" fill="#FEF3C7" stroke="#D97706" stroke-width="1.6"/>
+  <text x="337.5" y="146.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#78350F">Dispatcher</text>
+  <text x="337.5" y="162.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#0F172A">Servlet</text>
+  <line x1="395" y1="151" x2="409" y2="151" stroke="#334155" stroke-width="1.6" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <rect x="409" y="118" width="115" height="66" rx="8" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.6"/>
+  <text x="466.5" y="146.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#134E4A">Handler</text>
+  <text x="466.5" y="162.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#0F172A">Interceptor</text>
+  <line x1="524" y1="151" x2="538" y2="151" stroke="#334155" stroke-width="1.6" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <rect x="538" y="118" width="115" height="66" rx="8" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.6"/>
+  <text x="595.5" y="146.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1E3A8A">@Rest</text>
+  <text x="595.5" y="162.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#0F172A">Controller</text>
+  <line x1="653" y1="151" x2="667" y2="151" stroke="#334155" stroke-width="1.6" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <rect x="667" y="118" width="115" height="66" rx="8" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.6"/>
+  <text x="724.5" y="146.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#14532D">@Service</text>
+  <text x="724.5" y="162.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#0F172A">@Transactional</text>
+  <line x1="782" y1="151" x2="796" y2="151" stroke="#334155" stroke-width="1.6" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <rect x="796" y="118" width="115" height="66" rx="8" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.6"/>
+  <text x="853.5" y="146.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1E3A8A">JPA Repo /</text>
+  <text x="853.5" y="162.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#0F172A">Hibernate</text>
+  <line x1="911" y1="151" x2="925" y2="151" stroke="#334155" stroke-width="1.6" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <rect x="925" y="118" width="115" height="66" rx="8" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.6"/>
+  <text x="982.5" y="146.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#134E4A">PostgreSQL</text>
+  <text x="982.5" y="162.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#0F172A">(HikariCP)</text>
+  <rect x="80" y="224" width="900" height="20" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="1"/>
+  <text x="530.0" y="237.8" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#7F1D1D">Errors bubble to @RestControllerAdvice (ProblemDetail RFC 7807 / structured JSON) — never leak raw stack traces!</text>
+  <text x="530" y="276" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="400" fill="#475569">Filter = Servlet container level (CORS, JWT, TraceID)  ·  Interceptor = Spring MVC level (has HandlerMethod info)  ·  AOP = Bean method level</text>
+  <text x="530.0" y="340" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#64748B">Spring Boot auto-configures Tomcat, Jackson, DispatcherServlet, DataSource (HikariCP), Hibernate, and Actuator via @ConditionalOn*.</text>
+</svg>

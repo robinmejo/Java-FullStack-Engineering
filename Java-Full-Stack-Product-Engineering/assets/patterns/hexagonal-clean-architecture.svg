@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="360" viewBox="0 0 980 360" role="img">
+  <title>Hexagonal Clean Architecture Concentric Layers</title>
+  <desc>Concentric architecture placing pure Domain at the center, Application use cases around it, Ports as interfaces, and Adapters (Web, JPA, Kafka, External HTTP) on the outer ring.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/></marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/></marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#16A34A"/></marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/></marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/></marker>
+    <marker id="uml-triangle" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto"><path d="M 0 1 L 11 6 L 0 11 z" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/></marker>
+    <marker id="uml-diamond" viewBox="0 0 14 10" refX="0" refY="5" markerWidth="12" markerHeight="9" orient="auto"><path d="M 0 5 L 7 1 L 14 5 L 7 9 z" fill="#334155"/></marker>
+    <filter id="shadow" x="-4%" y="-6%" width="108%" height="114%"><feDropShadow dx="0" dy="1" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.06"/></filter>
+  </defs>
+  <rect x="0" y="0" width="980" height="360" fill="#FFFFFF"/>
+  <text x="490.0" y="34" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#0F172A">Hexagonal / Clean Architecture — Dependency Rule</text>
+  <text x="490.0" y="56" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#475569">Dependencies ALWAYS point INWARD: Adapters depend on Ports &amp; Domain — Domain depends on NOTHING</text>
+  <circle cx="340" cy="200" r="138" fill="#FEF3C7" stroke="#D97706" stroke-width="2"/>
+  <circle cx="340" cy="200" r="100" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+  <circle cx="340" cy="200" r="62" fill="#DCFCE7" stroke="#16A34A" stroke-width="2"/>
+  <text x="340" y="196" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#14532D">DOMAIN</text>
+  <text x="340" y="212" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#14532D">Entities / Rules</text>
+  <text x="340" y="126" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#1E3A8A">Application / Ports</text>
+  <text x="340" y="82" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#78350F">Adapters (Web · JPA · Kafka)</text>
+  <rect x="520" y="82" width="424" height="232" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+  <text x="532" y="102" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.4" fill="#334155">SPRING BOOT MAPPING</text>
+  <rect x="544" y="114" width="376" height="40" rx="8" fill="#FEF3C7" stroke="#D97706" stroke-width="1.6"/>
+  <text x="732.0" y="138.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="700" fill="#78350F">Driving Adapters → REST Controller, Kafka Consumer</text>
+  <rect x="544" y="166" width="376" height="40" rx="8" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.6"/>
+  <text x="732.0" y="190.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="700" fill="#1E3A8A">Ports (Interfaces) → OrderRepositoryPort, PaymentPort</text>
+  <rect x="544" y="218" width="376" height="40" rx="8" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.6"/>
+  <text x="732.0" y="242.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="700" fill="#134E4A">Driven Adapters → JpaOrderRepo, StripeHttpAdapter</text>
+  <rect x="544" y="268" width="376" height="34" rx="8" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.6"/>
+  <text x="732.0" y="289.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="700" fill="#14532D">Pure Java Domain → zero Spring/JPA annotations!</text>
+  <text x="490.0" y="350" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#64748B">Benefit: Swap PostgreSQL/Stripe/REST cleanly and unit-test core domain rules in milliseconds without booting Spring.</text>
+</svg>

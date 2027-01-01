@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="330" viewBox="0 0 1020 330" role="img">
+  <title>CAP and PACELC Theorems</title>
+  <desc>Decision tree: when a network partition happens choose Consistency or Availability; otherwise choose Latency or Consistency.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/></marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/></marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#16A34A"/></marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/></marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/></marker>
+    <marker id="uml-triangle" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto"><path d="M 0 1 L 11 6 L 0 11 z" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/></marker>
+    <marker id="uml-diamond" viewBox="0 0 14 10" refX="0" refY="5" markerWidth="12" markerHeight="9" orient="auto"><path d="M 0 5 L 7 1 L 14 5 L 7 9 z" fill="#334155"/></marker>
+    <filter id="shadow" x="-4%" y="-6%" width="108%" height="114%"><feDropShadow dx="0" dy="1" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.06"/></filter>
+  </defs>
+  <rect x="0" y="0" width="1020" height="330" fill="#FFFFFF"/>
+  <text x="510.0" y="34" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#0F172A">CAP &amp; PACELC Theorems — Distributed Trade-Off Guide</text>
+  <text x="510.0" y="56" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#475569">Networks ALWAYS partition eventually — design explicitly for P, and tune E for normal latency vs. consistency</text>
+  <rect x="400" y="74" width="220" height="48" rx="8" fill="#FEF3C7" stroke="#D97706" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="510.0" y="102.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#78350F">Network Partition (P)?</text>
+  <rect x="90" y="166" width="200" height="62" rx="8" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="190.0" y="185.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1E3A8A">CP (Consistency)</text>
+  <text x="190.0" y="201.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A">Reject/block stale writes</text>
+  <text x="190.0" y="216.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A">Banking · Locks · etcd</text>
+  <rect x="320" y="166" width="200" height="62" rx="8" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="420.0" y="185.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#14532D">AP (Availability)</text>
+  <text x="420.0" y="201.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A">Serve stale if needed</text>
+  <text x="420.0" y="216.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A">DNS · Cart · Feeds</text>
+  <rect x="640" y="166" width="310" height="62" rx="8" fill="#F3E8FF" stroke="#7C3AED" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="795.0" y="185.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#4C1D95">Else (Normal Operation)</text>
+  <text x="795.0" y="201.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A">PC/EC: PG Sync / Spanner</text>
+  <text x="795.0" y="216.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A">PA/EL: Dynamo / Cassandra</text>
+  <line x1="460" y1="122" x2="190" y2="166" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="286.45" y="126.0" width="77.1" height="14" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+  <text x="325.0" y="136.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600" fill="#475569">Yes (P) → C</text>
+  <line x1="490" y1="122" x2="420" y2="166" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="416.45" y="126.0" width="77.1" height="14" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+  <text x="455.0" y="136.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600" fill="#475569">Yes (P) → A</text>
+  <line x1="560" y1="122" x2="795" y2="166" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="626.75" y="126.0" width="101.5" height="14" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+  <text x="677.5" y="136.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600" fill="#475569">No (E) → L vs C</text>
+  <rect x="180" y="256" width="660" height="20" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="1"/>
+  <text x="510.0" y="269.8" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#7F1D1D">Avoid saying &#x27;My DB is CA&#x27; — single-node RDBMS isn&#x27;t partition-tolerant across regions!</text>
+  <text x="510.0" y="320" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#64748B">PACELC by Daniel Abadi extends CAP to explain real-world systems even when the network is healthy.</text>
+</svg>

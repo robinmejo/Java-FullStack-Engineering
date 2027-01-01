@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="360" viewBox="0 0 1040 360" role="img">
+  <title>Partitioning vs Sharding</title>
+  <desc>Side-by-side diagram comparing vertical/horizontal table partitioning inside one database node vs sharding across independent database servers.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/></marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/></marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#16A34A"/></marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/></marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/></marker>
+    <marker id="uml-triangle" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto"><path d="M 0 1 L 11 6 L 0 11 z" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/></marker>
+    <marker id="uml-diamond" viewBox="0 0 14 10" refX="0" refY="5" markerWidth="12" markerHeight="9" orient="auto"><path d="M 0 5 L 7 1 L 14 5 L 7 9 z" fill="#334155"/></marker>
+    <filter id="shadow" x="-4%" y="-6%" width="108%" height="114%"><feDropShadow dx="0" dy="1" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.06"/></filter>
+  </defs>
+  <rect x="0" y="0" width="1040" height="360" fill="#FFFFFF"/>
+  <text x="520.0" y="34" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#0F172A">Partitioning (Single DB) vs. Sharding (Multiple DB Nodes)</text>
+  <text x="520.0" y="56" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#475569">Partition first for manageability &amp; archival; shard only when one big node truly cannot keep up</text>
+  <rect x="30" y="76" width="466" height="230" rx="10" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.4"/>
+  <text x="42" y="96" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.4" fill="#334155">PARTITIONING (1 DATABASE INSTANCE)</text>
+  <path d="M 64 126 L 64 258 A 60.0 10 0 0 0 184 258 L 184 126 Z" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.6"/>
+  <ellipse cx="124.0" cy="126" rx="60.0" ry="10" fill="#FFFFFF" fill-opacity="0.45" stroke="#2563EB" stroke-width="1.6"/>
+  <text x="124.0" y="192.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1E3A8A">One PG</text>
+  <text x="124.0" y="207.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">Server</text>
+  <rect x="230" y="118" width="240" height="42" rx="8" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="350.0" y="134.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#14532D">orders_2025_q4 (Hot)</text>
+  <text x="350.0" y="150.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A">Range partition + small indexes</text>
+  <rect x="230" y="172" width="240" height="42" rx="8" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="350.0" y="188.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#134E4A">orders_2025_q3</text>
+  <text x="350.0" y="204.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A">Partition pruning skips!</text>
+  <rect x="230" y="226" width="240" height="42" rx="8" fill="#F1F5F9" stroke="#475569" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="350.0" y="242.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#0F172A">orders_2024 (Archive)</text>
+  <text x="350.0" y="258.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A">DROP TABLE instant cleanup</text>
+  <line x1="184" y1="192" x2="230" y2="139" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <line x1="184" y1="192" x2="230" y2="193" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <line x1="184" y1="192" x2="230" y2="247" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="528" y="76" width="482" height="230" rx="10" fill="#FFFBEB" stroke="#D97706" stroke-width="1.4"/>
+  <text x="540" y="96" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.4" fill="#334155">SHARDING (N INDEPENDENT DB NODES)</text>
+  <rect x="552" y="162" width="136" height="56" rx="8" fill="#FEF3C7" stroke="#D97706" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="620.0" y="185.8" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#78350F">Shard Router</text>
+  <text x="620.0" y="201.8" text-anchor="middle" font-family="Consolas, 'Cascadia Mono', 'Fira Code', Menlo, monospace" font-size="9.5" fill="#0F172A">hash(tenant_id) % 3</text>
+  <path d="M 758 110 L 758 146 A 110.0 10 0 0 0 978 146 L 978 110 Z" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.6"/>
+  <ellipse cx="868.0" cy="110" rx="110.0" ry="10" fill="#FFFFFF" fill-opacity="0.45" stroke="#16A34A" stroke-width="1.6"/>
+  <text x="868.0" y="128.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#14532D">Shard 0 (Node A)</text>
+  <text x="868.0" y="143.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">tenant 0,3,6…</text>
+  <path d="M 758 178 L 758 214 A 110.0 10 0 0 0 978 214 L 978 178 Z" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.6"/>
+  <ellipse cx="868.0" cy="178" rx="110.0" ry="10" fill="#FFFFFF" fill-opacity="0.45" stroke="#2563EB" stroke-width="1.6"/>
+  <text x="868.0" y="196.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1E3A8A">Shard 1 (Node B)</text>
+  <text x="868.0" y="211.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">tenant 1,4,7…</text>
+  <path d="M 758 246 L 758 282 A 110.0 10 0 0 0 978 282 L 978 246 Z" fill="#F3E8FF" stroke="#7C3AED" stroke-width="1.6"/>
+  <ellipse cx="868.0" cy="246" rx="110.0" ry="10" fill="#FFFFFF" fill-opacity="0.45" stroke="#7C3AED" stroke-width="1.6"/>
+  <text x="868.0" y="264.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#4C1D95">Shard 2 (Node C)</text>
+  <text x="868.0" y="279.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">tenant 2,5,8…</text>
+  <line x1="688" y1="176" x2="758" y2="128" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <line x1="688" y1="190" x2="758" y2="196" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <line x1="688" y1="204" x2="758" y2="264" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="520.0" y="350" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#64748B">Sharding pain points: cross-shard JOINs/transactions, hot celebrity keys, and resharding (mitigate with consistent hashing!).</text>
+</svg>

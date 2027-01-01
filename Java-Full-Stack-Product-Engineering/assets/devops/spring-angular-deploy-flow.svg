@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="290" viewBox="0 0 980 290" role="img">
+  <title>Spring Boot and Angular Build &amp; Deploy Flow</title>
+  <desc>Single-origin Nginx or CloudFront routing static SPA assets and /api traffic to Spring Boot containers.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/></marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/></marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#16A34A"/></marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/></marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/></marker>
+    <marker id="uml-triangle" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto"><path d="M 0 1 L 11 6 L 0 11 z" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/></marker>
+    <marker id="uml-diamond" viewBox="0 0 14 10" refX="0" refY="5" markerWidth="12" markerHeight="9" orient="auto"><path d="M 0 5 L 7 1 L 14 5 L 7 9 z" fill="#334155"/></marker>
+    <filter id="shadow" x="-4%" y="-6%" width="108%" height="114%"><feDropShadow dx="0" dy="1" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.06"/></filter>
+  </defs>
+  <rect x="0" y="0" width="980" height="290" fill="#FFFFFF"/>
+  <text x="490.0" y="34" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#0F172A">Spring Boot + Angular Unified Deployment Flow</text>
+  <text x="490.0" y="56" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#475569">Zero CORS issues in prod when routed behind one domain (`app.company.com` + `/api/*`)</text>
+  <rect x="38" y="112" width="180" height="64" rx="8" fill="#F3E8FF" stroke="#7C3AED" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="128.0" y="140.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#4C1D95">ng build (prod)</text>
+  <text x="128.0" y="156.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A">dist/browser/*.js</text>
+  <rect x="278" y="112" width="180" height="64" rx="8" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="368.0" y="140.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#14532D">mvn package</text>
+  <text x="368.0" y="156.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A">app.jar → JRE 21</text>
+  <rect x="518" y="112" width="200" height="64" rx="8" fill="#FEF3C7" stroke="#D97706" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="618.0" y="140.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#78350F">Nginx / CloudFront</text>
+  <text x="618.0" y="156.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A">/ → SPA · /api → Boot</text>
+  <rect x="778" y="112" width="166" height="64" rx="8" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="861.0" y="140.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#134E4A">Flyway + PG</text>
+  <text x="861.0" y="156.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A">Expand-Contract</text>
+  <line x1="218" y1="144" x2="518" y2="144" stroke="#334155" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+  <line x1="458" y1="144" x2="518" y2="144" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <line x1="718" y1="144" x2="778" y2="144" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="490.0" y="280" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#64748B">Always serve `index.html` with `Cache-Control: no-cache` and hashed JS/CSS chunks with `immutable, max-age=31536000`.</text>
+</svg>

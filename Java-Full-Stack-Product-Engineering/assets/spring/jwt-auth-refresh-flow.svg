@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="410" viewBox="0 0 1040 410" role="img">
+  <title>JWT Login, Access Token, Refresh Rotation &amp; Revocation Flow</title>
+  <desc>Sequence showing Angular client authenticating once, receiving short-lived access JWT and HttpOnly refresh token, sending Bearer JWT to API, refreshing seamlessly on 401, and revoking on logout.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/></marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/></marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#16A34A"/></marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/></marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/></marker>
+    <marker id="uml-triangle" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto"><path d="M 0 1 L 11 6 L 0 11 z" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/></marker>
+    <marker id="uml-diamond" viewBox="0 0 14 10" refX="0" refY="5" markerWidth="12" markerHeight="9" orient="auto"><path d="M 0 5 L 7 1 L 14 5 L 7 9 z" fill="#334155"/></marker>
+    <filter id="shadow" x="-4%" y="-6%" width="108%" height="114%"><feDropShadow dx="0" dy="1" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.06"/></filter>
+  </defs>
+  <rect x="0" y="0" width="1040" height="410" fill="#FFFFFF"/>
+  <text x="520.0" y="34" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#0F172A">JWT Authentication, Refresh Rotation &amp; Revocation</text>
+  <text x="520.0" y="56" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#475569">Short-lived Access Token (15 min) + Rotating Refresh Token (HttpOnly, Secure, SameSite Cookie)</text>
+  <rect x="50" y="74" width="180" height="40" rx="8" fill="#F3E8FF" stroke="#7C3AED" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="140.0" y="98.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#4C1D95">Angular SPA</text>
+  <line x1="140" y1="114" x2="140" y2="364" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <rect x="430" y="74" width="180" height="40" rx="8" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="520.0" y="98.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#14532D">Spring Security API</text>
+  <line x1="520" y1="114" x2="520" y2="364" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <rect x="810" y="74" width="180" height="40" rx="8" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="900.0" y="98.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#134E4A">PostgreSQL / Redis</text>
+  <line x1="900" y1="114" x2="900" y2="364" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <line x1="140" y1="146" x2="520" y2="146" stroke="#2563EB" stroke-width="1.6" marker-end="url(#arrow-blue)"/>
+  <rect x="212.15" y="128.0" width="235.7" height="14" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+  <text x="330.0" y="138.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600" fill="#475569">1. POST /auth/login (email, password)</text>
+  <line x1="520" y1="178" x2="900" y2="178" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="622.65" y="160.0" width="174.7" height="14" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+  <text x="710.0" y="170.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600" fill="#475569">2. Fetch user &amp; BCrypt hash</text>
+  <line x1="900" y1="210" x2="520" y2="210" stroke="#334155" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+  <rect x="573.85" y="192.0" width="272.3" height="14" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+  <text x="710.0" y="202.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600" fill="#475569">3. Store SHA-256(refresh_token) + family_id</text>
+  <line x1="520" y1="242" x2="140" y2="242" stroke="#16A34A" stroke-width="1.6" marker-end="url(#arrow-green)"/>
+  <rect x="178.60000000000002" y="224.0" width="302.79999999999995" height="14" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+  <text x="330.0" y="234.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600" fill="#475569">4. Access JWT (JSON) + Refresh (HttpOnly Cookie)</text>
+  <line x1="140" y1="278" x2="520" y2="278" stroke="#7C3AED" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="160.3" y="260.0" width="339.4" height="14" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+  <text x="330.0" y="270.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600" fill="#475569">5. GET /api/v1/employees (Authorization: Bearer &lt;jwt&gt;)</text>
+  <line x1="140" y1="314" x2="520" y2="314" stroke="#D97706" stroke-width="1.6" marker-end="url(#arrow-amber)"/>
+  <rect x="178.60000000000002" y="296.0" width="302.79999999999995" height="14" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+  <text x="330.0" y="306.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600" fill="#475569">6. On 401: POST /auth/refresh (cookie auto-sent)</text>
+  <line x1="520" y1="346" x2="900" y2="346" stroke="#DC2626" stroke-width="1.6" marker-end="url(#arrow-red)"/>
+  <rect x="537.25" y="328.0" width="345.5" height="14" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+  <text x="710.0" y="338.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600" fill="#475569">7. Rotate token (reuse detected? REVOKE entire family!)</text>
+  <text x="520.0" y="400" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#64748B">Never store refresh tokens or long-lived JWTs in localStorage (XSS theft risk!). Always hash stored refresh tokens in DB.</text>
+</svg>

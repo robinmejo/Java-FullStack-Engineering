@@ -35,7 +35,30 @@
 
 ---
 
-## Upcoming Topic Batches (Indexed for Planning)
+
+## All 20 Domain Hubs (Live Links)
+- **00** [Career Preparation & Software Engineering](00-Career-Preparation/README.md)
+- **01** [Core Java 21](01-Core-Java/README.md)
+- **02** [Data Structures & Algorithms (Java)](02-DSA/README.md)
+- **03** [Database Engineering & SQL (PG / MySQL / Redis / Mongo)](03-Database-Engineering/README.md)
+- **04** [Spring Framework 6.2](04-Spring-Framework/README.md)
+- **05** [Spring Boot, JPA/Hibernate & Transactions](05-Spring-Boot/README.md)
+- **06** [Spring Security 6.4](06-Spring-Security/README.md)
+- **07** [Microservices & Distributed Systems](07-Microservices/README.md)
+- **08** [Angular 19+ & TypeScript 5](08-Angular/README.md)
+- **09** [Full-Stack Architecture (10-Stage Flow)](09-Full-Stack-Architecture/README.md)
+- **10** [Software Design Patterns (31)](10-Software-Design-Patterns/README.md)
+- **11** [Low-Level Design (12 Full Systems)](11-LLD/README.md)
+- **12** [High-Level Design & System Design (16 Full Systems)](12-HLD-System-Design/README.md)
+- **13** [Testing & Quality Engineering](13-Testing/README.md)
+- **14** [DevOps, Docker, K8s, CI/CD & AWS](14-DevOps-Cloud/README.md)
+- **15** [Application Security (OWASP Top 10)](15-Security/README.md)
+- **16** [Engineering Practices & SRE](16-Engineering-Practices/README.md)
+- **17** [Six Real-World Projects](17-Real-World-Projects/README.md)
+- **18** [Product-Company Interviews (27 Tracks)](18-Product-Company-Interviews/README.md)
+- **19** [Revision Handbooks (14)](19-Revision/README.md)
+
+## Completed Batch History
 
 | Batch | Major Topic Groups |
 |---|---|

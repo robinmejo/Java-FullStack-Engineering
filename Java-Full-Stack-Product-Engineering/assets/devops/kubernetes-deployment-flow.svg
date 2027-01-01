@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="330" viewBox="0 0 1020 330" role="img">
+  <title>Kubernetes Cluster Core Objects</title>
+  <desc>Traffic enters Ingress -&gt; Service (ClusterIP) -&gt; Deployment-managed Pods reading ConfigMaps and Secrets with HPA autoscaling.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/></marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/></marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#16A34A"/></marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/></marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/></marker>
+    <marker id="uml-triangle" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto"><path d="M 0 1 L 11 6 L 0 11 z" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/></marker>
+    <marker id="uml-diamond" viewBox="0 0 14 10" refX="0" refY="5" markerWidth="12" markerHeight="9" orient="auto"><path d="M 0 5 L 7 1 L 14 5 L 7 9 z" fill="#334155"/></marker>
+    <filter id="shadow" x="-4%" y="-6%" width="108%" height="114%"><feDropShadow dx="0" dy="1" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.06"/></filter>
+  </defs>
+  <rect x="0" y="0" width="1020" height="330" fill="#FFFFFF"/>
+  <text x="510.0" y="34" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#0F172A">Kubernetes Core Objects — Spring Boot &amp; Angular</text>
+  <text x="510.0" y="56" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#475569">Deployment guarantees replicas · Readiness probe controls Service endpoints · ConfigMaps/Secrets decouple config</text>
+  <rect x="36" y="134" width="145" height="62" rx="8" fill="#FEF3C7" stroke="#D97706" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="108.5" y="161.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#78350F">Ingress / ALB</text>
+  <text x="108.5" y="177.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A">TLS + Path Route</text>
+  <rect x="236" y="134" width="160" height="62" rx="8" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="316.0" y="161.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1E3A8A">Service (ClusterIP)</text>
+  <text x="316.0" y="177.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A">Stable DNS + LB</text>
+  <rect x="452" y="78" width="300" height="178" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="1.4"/>
+  <text x="464" y="98" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.4" fill="#334155">DEPLOYMENT (HPA 2..10 PODS)</text>
+  <rect x="476" y="114" width="115" height="52" rx="8" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.6"/>
+  <text x="533.5" y="136.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#14532D">Pod 1</text>
+  <text x="533.5" y="152.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A">app + probes</text>
+  <rect x="612" y="114" width="115" height="52" rx="8" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.6"/>
+  <text x="669.5" y="136.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#14532D">Pod 2</text>
+  <text x="669.5" y="152.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A">app + probes</text>
+  <rect x="476" y="182" width="251" height="48" rx="8" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.6"/>
+  <text x="601.5" y="210.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#134E4A">Resource req/limits + SIGTERM</text>
+  <rect x="804" y="96" width="178" height="52" rx="8" fill="#F1F5F9" stroke="#475569" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="893.0" y="118.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">ConfigMap</text>
+  <text x="893.0" y="134.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A">non-secret YAML</text>
+  <rect x="804" y="168" width="178" height="52" rx="8" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="893.0" y="190.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#7F1D1D">Secret / Vault</text>
+  <text x="893.0" y="206.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A">DB_PASS · JWT_KEY</text>
+  <line x1="181" y1="165" x2="236" y2="165" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <line x1="396" y1="165" x2="452" y2="165" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <line x1="804" y1="122" x2="752" y2="140" stroke="#334155" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+  <line x1="804" y1="194" x2="752" y2="178" stroke="#334155" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+  <text x="510.0" y="320" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#64748B">Liveness checks JVM health (never external DB!); Readiness checks DB so failing pods drain traffic without restart storms.</text>
+</svg>

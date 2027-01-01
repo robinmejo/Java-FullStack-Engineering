@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="320" viewBox="0 0 1020 320" role="img">
+  <title>Distributed Tracing Span Waterfall</title>
+  <desc>Single traceId propagating via W3C traceparent header across Gateway, Order Service, PostgreSQL, Payment Service, and Kafka consumer spans.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/></marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/></marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#16A34A"/></marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/></marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/></marker>
+    <marker id="uml-triangle" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto"><path d="M 0 1 L 11 6 L 0 11 z" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/></marker>
+    <marker id="uml-diamond" viewBox="0 0 14 10" refX="0" refY="5" markerWidth="12" markerHeight="9" orient="auto"><path d="M 0 5 L 7 1 L 14 5 L 7 9 z" fill="#334155"/></marker>
+    <filter id="shadow" x="-4%" y="-6%" width="108%" height="114%"><feDropShadow dx="0" dy="1" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.06"/></filter>
+  </defs>
+  <rect x="0" y="0" width="1020" height="320" fill="#FFFFFF"/>
+  <text x="510.0" y="34" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#0F172A">Distributed Tracing — OpenTelemetry Span Waterfall (traceId = abc123)</text>
+  <text x="510.0" y="56" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#475569">One traceId propagated via W3C `traceparent` header reveals the exact slow hop across 5 services</text>
+  <text x="44" y="106" text-anchor="start" font-family="Consolas, 'Cascadia Mono', 'Fira Code', Menlo, monospace" font-size="11" font-weight="600" fill="#0F172A">API Gateway (total)</text>
+  <rect x="260" y="88" width="680" height="26" rx="4" fill="#F1F5F9" stroke="#475569" stroke-width="1.6"/>
+  <text x="600.0" y="105.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#0F172A">142 ms</text>
+  <text x="44" y="146" text-anchor="start" font-family="Consolas, 'Cascadia Mono', 'Fira Code', Menlo, monospace" font-size="11" font-weight="600" fill="#0F172A">Order Service</text>
+  <rect x="290" y="128" width="560" height="26" rx="4" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.6"/>
+  <text x="570.0" y="145.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#1E3A8A">118 ms</text>
+  <text x="44" y="186" text-anchor="start" font-family="Consolas, 'Cascadia Mono', 'Fira Code', Menlo, monospace" font-size="11" font-weight="600" fill="#0F172A">  PG INSERT order</text>
+  <rect x="315" y="168" width="70" height="26" rx="4" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.6"/>
+  <text x="350.0" y="185.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#134E4A">8 ms</text>
+  <text x="44" y="226" text-anchor="start" font-family="Consolas, 'Cascadia Mono', 'Fira Code', Menlo, monospace" font-size="11" font-weight="600" fill="#0F172A">  Payment HTTP call</text>
+  <rect x="400" y="208" width="390" height="26" rx="4" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.6"/>
+  <text x="595.0" y="225.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#7F1D1D">94 ms ← bottleneck!</text>
+  <text x="44" y="266" text-anchor="start" font-family="Consolas, 'Cascadia Mono', 'Fira Code', Menlo, monospace" font-size="11" font-weight="600" fill="#0F172A">Kafka → Notification</text>
+  <rect x="760" y="248" width="160" height="26" rx="4" fill="#F3E8FF" stroke="#7C3AED" stroke-width="1.6"/>
+  <text x="840.0" y="265.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#4C1D95">async 24 ms</text>
+  <text x="510.0" y="310" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#64748B">Correlate the 3 pillars: Metrics (something is slow) → Traces (WHICH span is slow) → Structured Logs (WHY it failed).</text>
+</svg>

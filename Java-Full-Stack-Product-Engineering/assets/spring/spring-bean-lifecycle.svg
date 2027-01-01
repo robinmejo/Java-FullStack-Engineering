@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="340" viewBox="0 0 1060 340" role="img">
+  <title>Spring Bean Lifecycle</title>
+  <desc>Sequential lifecycle from instantiation, dependency population, Aware callbacks, BeanPostProcessor before init, initialization callbacks, BeanPostProcessor after init (AOP proxy), ready state, and graceful shutdown destroy callbacks.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/></marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/></marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#16A34A"/></marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/></marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/></marker>
+    <marker id="uml-triangle" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto"><path d="M 0 1 L 11 6 L 0 11 z" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/></marker>
+    <marker id="uml-diamond" viewBox="0 0 14 10" refX="0" refY="5" markerWidth="12" markerHeight="9" orient="auto"><path d="M 0 5 L 7 1 L 14 5 L 7 9 z" fill="#334155"/></marker>
+    <filter id="shadow" x="-4%" y="-6%" width="108%" height="114%"><feDropShadow dx="0" dy="1" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.06"/></filter>
+  </defs>
+  <rect x="0" y="0" width="1060" height="340" fill="#FFFFFF"/>
+  <text x="530.0" y="34" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#0F172A">Spring Bean Lifecycle (Where Proxies Actually Happen!)</text>
+  <text x="530.0" y="56" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#475569">AOP, @Transactional, @Async, and @Cacheable wrap beans inside BeanPostProcessor.postProcessAfterInitialization()</text>
+  <rect x="24" y="116" width="116" height="68" rx="8" fill="#F1F5F9" stroke="#475569" stroke-width="1.6"/>
+  <text x="82.0" y="145.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#0F172A">1. Instantiate</text>
+  <text x="82.0" y="161.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#0F172A">new Bean()</text>
+  <line x1="140" y1="150" x2="152" y2="150" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="152" y="116" width="116" height="68" rx="8" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.6"/>
+  <text x="210.0" y="145.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1E3A8A">2. Populate DI</text>
+  <text x="210.0" y="161.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#0F172A">inject deps</text>
+  <line x1="268" y1="150" x2="280" y2="150" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="280" y="116" width="116" height="68" rx="8" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.6"/>
+  <text x="338.0" y="145.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#134E4A">3. Aware Hooks</text>
+  <text x="338.0" y="161.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#0F172A">BeanName/Ctx</text>
+  <line x1="396" y1="150" x2="408" y2="150" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="408" y="116" width="116" height="68" rx="8" fill="#F3E8FF" stroke="#7C3AED" stroke-width="1.6"/>
+  <text x="466.0" y="145.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#4C1D95">4. BPP Before</text>
+  <text x="466.0" y="161.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#0F172A">postProcess*</text>
+  <line x1="524" y1="150" x2="536" y2="150" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="536" y="116" width="116" height="68" rx="8" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.6"/>
+  <text x="594.0" y="145.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#14532D">5. Init Hooks</text>
+  <text x="594.0" y="161.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#0F172A">@PostConstruct</text>
+  <line x1="652" y1="150" x2="664" y2="150" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="664" y="116" width="116" height="68" rx="8" fill="#FEF3C7" stroke="#D97706" stroke-width="1.6"/>
+  <text x="722.0" y="145.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#78350F">6. BPP After</text>
+  <text x="722.0" y="161.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#0F172A">AOP PROXY!</text>
+  <line x1="780" y1="150" x2="792" y2="150" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="792" y="116" width="116" height="68" rx="8" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.6"/>
+  <text x="850.0" y="145.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#14532D">7. Ready / Use</text>
+  <text x="850.0" y="161.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#0F172A">in container</text>
+  <line x1="908" y1="150" x2="920" y2="150" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="920" y="116" width="116" height="68" rx="8" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.6"/>
+  <text x="978.0" y="145.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#7F1D1D">8. Destroy</text>
+  <text x="978.0" y="161.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#0F172A">@PreDestroy</text>
+  <rect x="150" y="224" width="760" height="20" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="1"/>
+  <text x="530.0" y="237.8" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#7F1D1D">Trap: Calling a @Transactional method inside @PostConstruct may bypass proxy if not yet wrapped!</text>
+  <text x="530.0" y="330" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#64748B">Shutdown destroy callbacks run for singleton beans on graceful SIGTERM — NOT for prototype-scoped beans.</text>
+</svg>

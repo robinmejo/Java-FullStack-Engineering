@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="420" viewBox="0 0 1040 420" role="img">
+  <title>LLD 05 — Splitwise Expense Sharing UML</title>
+  <desc>Strategy-based Split calculators (Equal, Exact, Percent) + net balance ledger &amp; greedy settlement minimizer</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/></marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/></marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#16A34A"/></marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/></marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/></marker>
+    <marker id="uml-triangle" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto"><path d="M 0 1 L 11 6 L 0 11 z" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/></marker>
+    <marker id="uml-diamond" viewBox="0 0 14 10" refX="0" refY="5" markerWidth="12" markerHeight="9" orient="auto"><path d="M 0 5 L 7 1 L 14 5 L 7 9 z" fill="#334155"/></marker>
+    <filter id="shadow" x="-4%" y="-6%" width="108%" height="114%"><feDropShadow dx="0" dy="1" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.06"/></filter>
+  </defs>
+  <rect x="0" y="0" width="1040" height="420" fill="#FFFFFF"/>
+  <text x="520.0" y="34" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#0F172A">LLD 05 — Splitwise Expense Sharing UML</text>
+  <text x="520.0" y="56" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#475569">Strategy-based Split calculators (Equal, Exact, Percent) + net balance ledger &amp; greedy settlement minimizer</text>
+  <rect x="34" y="84" width="230" height="108" rx="6" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.5" filter="url(#shadow)"/>
+  <path d="M 34 90 Q 34 84 40 84 L 258 84 Q 264 84 264 90 L 264 112 L 34 112 Z" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.2"/>
+  <text x="149.0" y="102.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#1E3A8A">ExpenseService</text>
+  <text x="42" y="127" text-anchor="start" font-family="Consolas, 'Cascadia Mono', 'Fira Code', Menlo, monospace" font-size="10" font-weight="400" fill="#0F172A">-ledger: BalanceSheet</text>
+  <text x="42" y="142" text-anchor="start" font-family="Consolas, 'Cascadia Mono', 'Fira Code', Menlo, monospace" font-size="10" font-weight="400" fill="#0F172A">-splitters: Map</text>
+  <line x1="34" y1="152" x2="264" y2="152" stroke="#2563EB" stroke-width="1"/>
+  <text x="42" y="167" text-anchor="start" font-family="Consolas, 'Cascadia Mono', 'Fira Code', Menlo, monospace" font-size="10" font-weight="400" fill="#0F172A">+addExpense(req)</text>
+  <text x="42" y="182" text-anchor="start" font-family="Consolas, 'Cascadia Mono', 'Fira Code', Menlo, monospace" font-size="10" font-weight="400" fill="#0F172A">+settle(from,to,amt)</text>
+  <rect x="334" y="84" width="220" height="85" rx="6" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.5" filter="url(#shadow)"/>
+  <path d="M 334 90 Q 334 84 340 84 L 548 84 Q 554 84 554 90 L 554 124 L 334 124 Z" fill="#F3E8FF" stroke="#7C3AED" stroke-width="1.2"/>
+  <text x="444.0" y="98" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#4C1D95">&lt;&lt;interface&gt;&gt;</text>
+  <text x="444.0" y="114" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#4C1D95">SplitStrategy</text>
+  <line x1="334" y1="144" x2="554" y2="144" stroke="#7C3AED" stroke-width="1"/>
+  <text x="342" y="159" text-anchor="start" font-family="Consolas, 'Cascadia Mono', 'Fira Code', Menlo, monospace" font-size="10" font-weight="400" fill="#0F172A">+compute(total, inputs)</text>
+  <rect x="634" y="84" width="220" height="73" rx="6" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.5" filter="url(#shadow)"/>
+  <path d="M 634 90 Q 634 84 640 84 L 848 84 Q 854 84 854 90 L 854 112 L 634 112 Z" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.2"/>
+  <text x="744.0" y="102.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#134E4A">Equal / Exact / Pct</text>
+  <line x1="634" y1="132" x2="854" y2="132" stroke="#0D9488" stroke-width="1"/>
+  <text x="642" y="147" text-anchor="start" font-family="Consolas, 'Cascadia Mono', 'Fira Code', Menlo, monospace" font-size="10" font-weight="400" fill="#0F172A">+compute(...)</text>
+  <rect x="34" y="240" width="230" height="93" rx="6" fill="#FFFFFF" stroke="#16A34A" stroke-width="1.5" filter="url(#shadow)"/>
+  <path d="M 34 246 Q 34 240 40 240 L 258 240 Q 264 240 264 246 L 264 268 L 34 268 Z" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.2"/>
+  <text x="149.0" y="258.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#14532D">BalanceSheet</text>
+  <text x="42" y="283" text-anchor="start" font-family="Consolas, 'Cascadia Mono', 'Fira Code', Menlo, monospace" font-size="10" font-weight="400" fill="#0F172A">-net: Map&lt;Pair,Money&gt;</text>
+  <line x1="34" y1="293" x2="264" y2="293" stroke="#16A34A" stroke-width="1"/>
+  <text x="42" y="308" text-anchor="start" font-family="Consolas, 'Cascadia Mono', 'Fira Code', Menlo, monospace" font-size="10" font-weight="400" fill="#0F172A">+record(payer, owe)</text>
+  <text x="42" y="323" text-anchor="start" font-family="Consolas, 'Cascadia Mono', 'Fira Code', Menlo, monospace" font-size="10" font-weight="400" fill="#0F172A">+getBalances(user)</text>
+  <rect x="334" y="240" width="220" height="73" rx="6" fill="#FFFFFF" stroke="#D97706" stroke-width="1.5" filter="url(#shadow)"/>
+  <path d="M 334 246 Q 334 240 340 240 L 548 240 Q 554 240 554 246 L 554 268 L 334 268 Z" fill="#FEF3C7" stroke="#D97706" stroke-width="1.2"/>
+  <text x="444.0" y="258.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#78350F">DebtSimplifier</text>
+  <line x1="334" y1="288" x2="554" y2="288" stroke="#D97706" stroke-width="1"/>
+  <text x="342" y="303" text-anchor="start" font-family="Consolas, 'Cascadia Mono', 'Fira Code', Menlo, monospace" font-size="10" font-weight="400" fill="#0F172A">+minTransfers(net)</text>
+  <line x1="264" y1="136" x2="334" y2="136" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="281.8" y="118.0" width="34.4" height="14" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+  <text x="299.0" y="128.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600" fill="#475569">uses</text>
+  <line x1="634" y1="136" x2="554" y2="136" stroke="#334155" stroke-width="1.6" marker-end="url(#uml-triangle)"/>
+  <rect x="576.8" y="118.0" width="34.4" height="14" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+  <text x="594.0" y="128.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600" fill="#475569">impl</text>
+  <line x1="149" y1="198" x2="149" y2="240" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="122.65" y="201.0" width="52.699999999999996" height="14" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+  <text x="149.0" y="211.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600" fill="#475569">updates</text>
+  <line x1="264" y1="288" x2="334" y2="288" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="263.5" y="270.0" width="71.0" height="14" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+  <text x="299.0" y="280.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600" fill="#475569">simplifies</text>
+  <text x="520.0" y="410" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#64748B">LLD UML Class Diagram · Verified SVG (Zero Mermaid) · Focus on SOLID boundaries, extensibility &amp; thread safety</text>
+</svg>

@@ -31,7 +31,7 @@
 - [Engineering Glossary (A–Z)](GLOSSARY.md)
 - [Learning Strategy](LEARNING-STRATEGY.md)
 
-### Active Modules (Batch 1 Complete)
+### Quick Hubs
 - [00 — Career Preparation & Software Engineering](00-Career-Preparation/README.md)
 - [Question-Asking & Technical Communication](question-skills/README.md)
 - [Coding Practice Hub](coding-practice/README.md) ([Catalog](coding-practice/PROBLEM-CATALOG.md) · [Daily Tracker](coding-practice/DAILY-PRACTICE-TRACKER.md))
@@ -52,25 +52,25 @@
 | 00 | Career Preparation & Software Engineering | **Complete** | [00-Career-Preparation/](00-Career-Preparation/README.md) |
 | 01 | Core Java (Fundamentals → JVM → Concurrency) | **Complete** | [01-Core-Java/](01-Core-Java/README.md) |
 | 02 | Data Structures & Algorithms (Java) | **Complete** | [02-DSA/](02-DSA/README.md) |
-| 03 | Database Engineering & SQL (PG, MySQL, Redis, Mongo) | Pending (Batch 4) | `03-Database-Engineering/` |
-| 04 | Spring Framework | Pending (Batch 5) | `04-Spring-Framework/` |
-| 05 | Spring Boot, JPA/Hibernate & Transactions | Pending (Batch 5) | `05-Spring-Boot/` |
-| 06 | Spring Security (JWT, RBAC, OAuth2/OIDC) | Pending (Batch 6) | `06-Spring-Security/` |
-| 07 | Microservices & Distributed Systems | Pending (Batch 8) | `07-Microservices/` |
-| 08 | Angular & TypeScript | Pending (Batch 7) | `08-Angular/` |
-| 09 | Full-Stack Architecture (10-Stage Flow) | Pending (Batch 7) | `09-Full-Stack-Architecture/` |
-| 10 | Software Design Patterns (31 GoF + Enterprise) | Pending (Batch 9) | `10-Software-Design-Patterns/` |
-| 11 | Low-Level Design (12 Full Systems) | Pending (Batch 9) | `11-LLD/` |
-| 12 | High-Level Design & System Design (16 Full Systems) | Pending (Batch 10) | `12-HLD-System-Design/` |
-| 13 | Testing & Quality Engineering | Pending (Batch 11) | `13-Testing/` |
-| 14 | DevOps & Cloud (Docker, K8s, CI/CD, AWS, Terraform) | Pending (Batch 11) | `14-DevOps-Cloud/` |
-| 15 | Application Security (OWASP Top 10 & Secure Coding) | Pending (Batch 11) | `15-Security/` |
-| 16 | Engineering Practices (Clean Code, RCA, SRE) | Pending (Batch 11) | `16-Engineering-Practices/` |
-| 17 | Six Real-World Projects | Pending (Batch 12) | `17-Real-World-Projects/` |
-| 18 | Product-Company Interview Preparation (27 Tracks) | Pending (Batch 13) | `18-Product-Company-Interviews/` |
-| 19 | Revision Handbooks & Final Audit (14 Handbooks) | Pending (Batch 14) | `19-Revision/` |
+| 03 | Database Engineering & SQL (PG, MySQL, Redis, Mongo) | **Complete** | [03-Database-Engineering/](03-Database-Engineering/README.md) |
+| 04 | Spring Framework | **Complete** | [04-Spring-Framework/](04-Spring-Framework/README.md) |
+| 05 | Spring Boot, JPA/Hibernate & Transactions | **Complete** | [05-Spring-Boot/](05-Spring-Boot/README.md) |
+| 06 | Spring Security (JWT, RBAC, OAuth2/OIDC) | **Complete** | [06-Spring-Security/](06-Spring-Security/README.md) |
+| 07 | Microservices & Distributed Systems | **Complete** | [07-Microservices/](07-Microservices/README.md) |
+| 08 | Angular & TypeScript | **Complete** | [08-Angular/](08-Angular/README.md) |
+| 09 | Full-Stack Architecture (10-Stage Flow) | **Complete** | [09-Full-Stack-Architecture/](09-Full-Stack-Architecture/README.md) |
+| 10 | Software Design Patterns (31 GoF + Enterprise) | **Complete** | [10-Software-Design-Patterns/](10-Software-Design-Patterns/README.md) |
+| 11 | Low-Level Design (12 Full Systems) | **Complete** | [11-LLD/](11-LLD/README.md) |
+| 12 | High-Level Design & System Design (16 Full Systems) | **Complete** | [12-HLD-System-Design/](12-HLD-System-Design/README.md) |
+| 13 | Testing & Quality Engineering | **Complete** | [13-Testing/](13-Testing/README.md) |
+| 14 | DevOps & Cloud (Docker, K8s, CI/CD, AWS, Terraform) | **Complete** | [14-DevOps-Cloud/](14-DevOps-Cloud/README.md) |
+| 15 | Application Security (OWASP Top 10 & Secure Coding) | **Complete** | [15-Security/](15-Security/README.md) |
+| 16 | Engineering Practices (Clean Code, RCA, SRE) | **Complete** | [16-Engineering-Practices/](16-Engineering-Practices/README.md) |
+| 17 | Six Real-World Projects | **Complete** | [17-Real-World-Projects/](17-Real-World-Projects/README.md) |
+| 18 | Product-Company Interview Preparation (27 Tracks) | **Complete** | [18-Product-Company-Interviews/](18-Product-Company-Interviews/README.md) |
+| 19 | Revision Handbooks & Final Audit (14 Handbooks) | **Complete** | [19-Revision/](19-Revision/README.md) |
 
-*(Note: Links in the table above are activated immediately when each batch lands so every single link in this repository always resolves cleanly.)*
+**All 20 curriculum domains, cross-cutting practice banks, 107 verified SVGs, and assessments are live and link-audited.**
 
 ---
 
