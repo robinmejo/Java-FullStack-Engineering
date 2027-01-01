@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="640" viewBox="0 0 1120 640" role="img">
+  <title>Java Full-Stack Product Engineering — 20-Domain Curriculum Map</title>
+  <desc>Layered dependency diagram connecting Career &amp; Question Skills, Core Foundations, Backend &amp; Security, Angular Full-Stack, Distributed Systems &amp; Design, Production Ops, Six Real-World Projects, and SDE-2 Interviews &amp; Revision.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/></marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/></marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#16A34A"/></marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/></marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/></marker>
+    <marker id="uml-triangle" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto"><path d="M 0 1 L 11 6 L 0 11 z" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/></marker>
+    <marker id="uml-diamond" viewBox="0 0 14 10" refX="0" refY="5" markerWidth="12" markerHeight="9" orient="auto"><path d="M 0 5 L 7 1 L 14 5 L 7 9 z" fill="#334155"/></marker>
+    <filter id="shadow" x="-4%" y="-6%" width="108%" height="114%"><feDropShadow dx="0" dy="1" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.06"/></filter>
+  </defs>
+  <rect x="0" y="0" width="1120" height="640" fill="#FFFFFF"/>
+  <text x="560.0" y="34" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#0F172A">Java Full-Stack Product Engineering — 20-Domain Map</text>
+  <text x="560.0" y="56" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#475569">Prerequisite flow from fundamentals through internals, 6 real-world projects, and SDE-2 interview readiness</text>
+  <rect x="28" y="76" width="1064" height="96" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+  <text x="40" y="96" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.4" fill="#334155">PHASE 1 &amp; 2 · MINDSET, CORE JAVA, DSA &amp; DATA</text>
+  <rect x="46" y="104" width="180" height="54" rx="8" fill="#F1F5F9" stroke="#475569" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="136.0" y="127.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">00 · Career &amp; Ownership</text>
+  <text x="136.0" y="143.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A">SDE-2 Bar · NFRs · RCA</text>
+  <rect x="248" y="104" width="190" height="54" rx="8" fill="#F1F5F9" stroke="#475569" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="343.0" y="127.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">Question Skills</text>
+  <text x="343.0" y="143.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A">Clarify · Debug · Prompts</text>
+  <rect x="460" y="104" width="210" height="54" rx="8" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="565.0" y="127.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1E3A8A">01 · Core Java 21</text>
+  <text x="565.0" y="143.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A">OOP · Collections · JVM · Threads</text>
+  <rect x="692" y="104" width="180" height="54" rx="8" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="782.0" y="127.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1E3A8A">02 · DSA (Java)</text>
+  <text x="782.0" y="143.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A">Patterns · Dry Runs · Big O</text>
+  <rect x="894" y="104" width="180" height="54" rx="8" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="984.0" y="127.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#134E4A">03 · Databases &amp; SQL</text>
+  <text x="984.0" y="143.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A">PG · MySQL · Redis · Mongo</text>
+  <line x1="226" y1="131" x2="248" y2="131" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <line x1="438" y1="131" x2="460" y2="131" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <line x1="670" y1="131" x2="692" y2="131" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <line x1="872" y1="131" x2="894" y2="131" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="28" y="198" width="1064" height="104" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+  <text x="40" y="218" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.4" fill="#334155">PHASE 3 &amp; 4 · BACKEND, SECURITY, ANGULAR &amp; FULL-STACK FLOW</text>
+  <rect x="46" y="228" width="185" height="56" rx="8" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="138.5" y="252.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#14532D">04 · Spring Framework</text>
+  <text x="138.5" y="268.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A">IoC · DI · Lifecycle · AOP</text>
+  <rect x="252" y="228" width="200" height="56" rx="8" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="352.0" y="252.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#14532D">05 · Spring Boot &amp; JPA</text>
+  <text x="352.0" y="268.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A">REST · Hibernate · @Transactional</text>
+  <rect x="473" y="228" width="185" height="56" rx="8" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="565.5" y="252.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#7F1D1D">06 · Spring Security</text>
+  <text x="565.5" y="268.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A">Filter Chain · JWT · OAuth2</text>
+  <rect x="679" y="228" width="190" height="56" rx="8" fill="#F3E8FF" stroke="#7C3AED" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="774.0" y="252.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#4C1D95">08 · Angular &amp; TS</text>
+  <text x="774.0" y="268.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A">Standalone · Signals · RxJS</text>
+  <rect x="890" y="228" width="184" height="56" rx="8" fill="#FEF3C7" stroke="#D97706" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="982.0" y="252.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#78350F">09 · Full-Stack Flow</text>
+  <text x="982.0" y="268.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A">10-Stage UI → DB Trace</text>
+  <line x1="231" y1="256" x2="252" y2="256" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <line x1="452" y1="256" x2="473" y2="256" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <line x1="658" y1="256" x2="679" y2="256" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <line x1="869" y1="256" x2="890" y2="256" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <line x1="565" y1="172" x2="352" y2="198" stroke="#64748B" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+  <line x1="984" y1="172" x2="352" y2="198" stroke="#64748B" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+  <rect x="28" y="328" width="1064" height="96" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+  <text x="40" y="348" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.4" fill="#334155">PHASE 5 · DISTRIBUTED SYSTEMS, PATTERNS, LLD &amp; HLD</text>
+  <rect x="46" y="356" width="235" height="54" rx="8" fill="#FEF3C7" stroke="#D97706" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="163.5" y="379.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#78350F">07 · Microservices &amp; Kafka</text>
+  <text x="163.5" y="395.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A">DDD · Saga · Outbox · Resilience</text>
+  <rect x="306" y="356" width="235" height="54" rx="8" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="423.5" y="379.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1E3A8A">10 · Design Patterns (31)</text>
+  <text x="423.5" y="395.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A">GoF + Enterprise / Hexagonal</text>
+  <rect x="566" y="356" width="240" height="54" rx="8" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="686.0" y="379.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1E3A8A">11 · Low-Level Design (12)</text>
+  <text x="686.0" y="395.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A">UML · Java · Concurrency · Tests</text>
+  <rect x="831" y="356" width="243" height="54" rx="8" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="952.5" y="379.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#134E4A">12 · HLD &amp; System Design (16)</text>
+  <text x="952.5" y="395.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A">CAP · Cache · Shard · Scale</text>
+  <line x1="281" y1="383" x2="306" y2="383" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <line x1="541" y1="383" x2="566" y2="383" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <line x1="806" y1="383" x2="831" y2="383" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <line x1="352" y1="302" x2="163" y2="328" stroke="#64748B" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+  <line x1="982" y1="302" x2="952" y2="328" stroke="#64748B" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+  <rect x="28" y="450" width="535" height="86" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+  <text x="40" y="470" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.4" fill="#334155">PHASE 6A · PRODUCTION ENGINEERING &amp; QUALITY</text>
+  <rect x="44" y="478" width="118" height="46" rx="8" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="103.0" y="497.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#14532D">13 · Testing</text>
+  <text x="103.0" y="513.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#0F172A">JUnit · Testcont.</text>
+  <rect x="172" y="478" width="118" height="46" rx="8" fill="#F1F5F9" stroke="#475569" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="231.0" y="497.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">14 · DevOps</text>
+  <text x="231.0" y="513.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#0F172A">Docker · K8s · AWS</text>
+  <rect x="300" y="478" width="118" height="46" rx="8" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="359.0" y="497.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#7F1D1D">15 · Security</text>
+  <text x="359.0" y="513.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#0F172A">OWASP · Crypto</text>
+  <rect x="428" y="478" width="120" height="46" rx="8" fill="#F1F5F9" stroke="#475569" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="488.0" y="497.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">16 · Practices</text>
+  <text x="488.0" y="513.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#0F172A">Clean · RCA · SRE</text>
+  <rect x="582" y="450" width="510" height="86" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+  <text x="594" y="470" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.4" fill="#334155">PHASE 6B · SYNTHESIS, INTERVIEWS &amp; REVISION</text>
+  <rect x="598" y="478" width="152" height="46" rx="8" fill="#FEF3C7" stroke="#D97706" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="674.0" y="497.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#78350F">17 · 6 Real Projects</text>
+  <text x="674.0" y="513.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#0F172A">P1 Emp → P6 SaaS</text>
+  <rect x="762" y="478" width="152" height="46" rx="8" fill="#F3E8FF" stroke="#7C3AED" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="838.0" y="497.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#4C1D95">18 · Interviews (27)</text>
+  <text x="838.0" y="513.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#0F172A">SDE-2 Reasoning</text>
+  <rect x="926" y="478" width="150" height="46" rx="8" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="1001.0" y="497.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#134E4A">19 · Revision (14)</text>
+  <text x="1001.0" y="513.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#0F172A">Handbooks &amp; Mocks</text>
+  <line x1="563" y1="493" x2="582" y2="493" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="28" y="552" width="1064" height="52" rx="10" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4" stroke-dasharray="6 4"/>
+  <text x="560" y="582" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#1E3A8A">CONTINUOUS PRACTICE LAYER:   coding-practice/ (10 categories + separate solutions/)   ·   DAILY-PRACTICE-TRACKER.md   ·   assessments/</text>
+  <text x="560.0" y="630" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#64748B">Java-Full-Stack-Product-Engineering · Verified SVG (Zero Mermaid) · Batch 1 Architecture Overview</text>
+</svg>

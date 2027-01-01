@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="390" viewBox="0 0 1020 390" role="img">
+  <title>Java Thread States (java.lang.Thread.State)</title>
+  <desc>State transitions among NEW, RUNNABLE, BLOCKED, WAITING, TIMED_WAITING, and TERMINATED.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/></marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/></marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#16A34A"/></marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/></marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/></marker>
+    <marker id="uml-triangle" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto"><path d="M 0 1 L 11 6 L 0 11 z" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/></marker>
+    <marker id="uml-diamond" viewBox="0 0 14 10" refX="0" refY="5" markerWidth="12" markerHeight="9" orient="auto"><path d="M 0 5 L 7 1 L 14 5 L 7 9 z" fill="#334155"/></marker>
+    <filter id="shadow" x="-4%" y="-6%" width="108%" height="114%"><feDropShadow dx="0" dy="1" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.06"/></filter>
+  </defs>
+  <rect x="0" y="0" width="1020" height="390" fill="#FFFFFF"/>
+  <text x="510.0" y="34" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#0F172A">Java Thread Lifecycle — Thread.State</text>
+  <text x="510.0" y="56" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#475569">Transitions across all 6 states defined by java.lang.Thread.State</text>
+  <rect x="38" y="155" width="130" height="62" rx="8" fill="#F1F5F9" stroke="#475569" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="103.0" y="174.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">NEW</text>
+  <text x="103.0" y="190.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A">new Thread(r)</text>
+  <text x="103.0" y="205.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A">not started</text>
+  <rect x="236" y="155" width="180" height="62" rx="8" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="326.0" y="174.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#14532D">RUNNABLE</text>
+  <text x="326.0" y="190.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A">Ready or Running</text>
+  <text x="326.0" y="205.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A">(OS schedules CPU)</text>
+  <rect x="508" y="72" width="195" height="60" rx="8" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="605.5" y="90.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#7F1D1D">BLOCKED</text>
+  <text x="605.5" y="106.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A">Waiting to acquire</text>
+  <text x="605.5" y="121.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A">synchronized monitor</text>
+  <rect x="508" y="156" width="195" height="60" rx="8" fill="#FEF3C7" stroke="#D97706" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="605.5" y="174.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#78350F">WAITING</text>
+  <text x="605.5" y="190.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A">wait() · join()</text>
+  <text x="605.5" y="205.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A">LockSupport.park()</text>
+  <rect x="508" y="240" width="195" height="60" rx="8" fill="#F3E8FF" stroke="#7C3AED" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="605.5" y="258.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#4C1D95">TIMED_WAITING</text>
+  <text x="605.5" y="274.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A">sleep(t) · wait(t)</text>
+  <text x="605.5" y="289.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A">join(t) · parkNanos()</text>
+  <rect x="804" y="155" width="174" height="62" rx="8" fill="#F1F5F9" stroke="#475569" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="891.0" y="174.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">TERMINATED</text>
+  <text x="891.0" y="190.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A">run() completed</text>
+  <text x="891.0" y="205.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A">or uncaught error</text>
+  <line x1="168" y1="186" x2="236" y2="186" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="175.65" y="169.0" width="52.699999999999996" height="14" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+  <text x="202.0" y="179.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600" fill="#475569">start()</text>
+  <line x1="416" y1="168" x2="508" y2="102" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow-red)"/>
+  <rect x="426.5" y="117.0" width="71.0" height="14" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+  <text x="462.0" y="127.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600" fill="#475569">enter sync</text>
+  <line x1="508" y1="118" x2="416" y2="180" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow-green)"/>
+  <rect x="417.35" y="151.0" width="89.3" height="14" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+  <text x="462.0" y="161.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600" fill="#475569">lock acquired</text>
+  <line x1="416" y1="186" x2="508" y2="186" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow-amber)"/>
+  <rect x="429.55" y="168.0" width="64.9" height="14" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+  <text x="462.0" y="178.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600" fill="#475569">wait/join</text>
+  <line x1="508" y1="200" x2="416" y2="200" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow-green)"/>
+  <rect x="411.25" y="204.0" width="101.5" height="14" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+  <text x="462.0" y="214.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600" fill="#475569">notify / unpark</text>
+  <line x1="416" y1="204" x2="508" y2="266" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow-blue)"/>
+  <rect x="429.55" y="237.0" width="64.9" height="14" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+  <text x="462.0" y="247.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600" fill="#475569">sleep(ms)</text>
+  <line x1="703" y1="102" x2="804" y2="172" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+  <line x1="703" y1="186" x2="804" y2="186" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+  <polyline points="326,217 326,326 891,326 891,217" fill="none" stroke="#334155" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <rect x="532.85" y="316" width="150.29999999999998" height="14" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+  <text x="608" y="326.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600" fill="#475569">run() finishes / throws</text>
+  <text x="510.0" y="380" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#64748B">Note: JVM does not distinguish &#x27;Ready&#x27; from &#x27;Running&#x27; — both are reported as RUNNABLE.</text>
+</svg>

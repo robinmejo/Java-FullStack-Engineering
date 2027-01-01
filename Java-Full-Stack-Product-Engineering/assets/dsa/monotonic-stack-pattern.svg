@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="340" viewBox="0 0 980 340" role="img">
+  <title>Monotonic Decreasing Stack (Daily Temperatures)</title>
+  <desc>Shows temperatures array and stack storing unresolved indices in decreasing order; when a warmer day arrives, pop and compute index delta.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/></marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/></marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#16A34A"/></marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/></marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/></marker>
+    <marker id="uml-triangle" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto"><path d="M 0 1 L 11 6 L 0 11 z" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/></marker>
+    <marker id="uml-diamond" viewBox="0 0 14 10" refX="0" refY="5" markerWidth="12" markerHeight="9" orient="auto"><path d="M 0 5 L 7 1 L 14 5 L 7 9 z" fill="#334155"/></marker>
+    <filter id="shadow" x="-4%" y="-6%" width="108%" height="114%"><feDropShadow dx="0" dy="1" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.06"/></filter>
+  </defs>
+  <rect x="0" y="0" width="980" height="340" fill="#FFFFFF"/>
+  <text x="490.0" y="34" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#0F172A">Monotonic Decreasing Stack — Next Greater Element</text>
+  <text x="490.0" y="56" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#475569">Store indices in decreasing temp order; pop immediately when a warmer day arrives</text>
+  <rect x="64" y="96" width="80" height="48" rx="8" fill="#F1F5F9" stroke="#475569" stroke-width="1.6"/>
+  <text x="104.0" y="116.8" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">73°</text>
+  <text x="104.0" y="132.8" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#0F172A">i=0</text>
+  <text x="104" y="168" text-anchor="middle" font-family="Consolas, 'Cascadia Mono', 'Fira Code', Menlo, monospace" font-size="10.5" font-weight="400" fill="#475569">ans=1</text>
+  <rect x="160" y="96" width="80" height="48" rx="8" fill="#F1F5F9" stroke="#475569" stroke-width="1.6"/>
+  <text x="200.0" y="116.8" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">74°</text>
+  <text x="200.0" y="132.8" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#0F172A">i=1</text>
+  <text x="200" y="168" text-anchor="middle" font-family="Consolas, 'Cascadia Mono', 'Fira Code', Menlo, monospace" font-size="10.5" font-weight="400" fill="#475569">ans=1</text>
+  <rect x="256" y="96" width="80" height="48" rx="8" fill="#FEF3C7" stroke="#D97706" stroke-width="1.6"/>
+  <text x="296.0" y="116.8" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#78350F">75°</text>
+  <text x="296.0" y="132.8" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#0F172A">i=2</text>
+  <text x="296" y="168" text-anchor="middle" font-family="Consolas, 'Cascadia Mono', 'Fira Code', Menlo, monospace" font-size="10.5" font-weight="400" fill="#475569">ans=0</text>
+  <rect x="352" y="96" width="80" height="48" rx="8" fill="#FEF3C7" stroke="#D97706" stroke-width="1.6"/>
+  <text x="392.0" y="116.8" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#78350F">71°</text>
+  <text x="392.0" y="132.8" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#0F172A">i=3</text>
+  <text x="392" y="168" text-anchor="middle" font-family="Consolas, 'Cascadia Mono', 'Fira Code', Menlo, monospace" font-size="10.5" font-weight="400" fill="#475569">ans=2</text>
+  <rect x="448" y="96" width="80" height="48" rx="8" fill="#FEF3C7" stroke="#D97706" stroke-width="1.6"/>
+  <text x="488.0" y="116.8" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#78350F">69°</text>
+  <text x="488.0" y="132.8" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#0F172A">i=4</text>
+  <text x="488" y="168" text-anchor="middle" font-family="Consolas, 'Cascadia Mono', 'Fira Code', Menlo, monospace" font-size="10.5" font-weight="400" fill="#475569">ans=1</text>
+  <rect x="544" y="96" width="80" height="48" rx="8" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.6"/>
+  <text x="584.0" y="116.8" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#14532D">72°</text>
+  <text x="584.0" y="132.8" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#0F172A">i=5</text>
+  <text x="584" y="168" text-anchor="middle" font-family="Consolas, 'Cascadia Mono', 'Fira Code', Menlo, monospace" font-size="10.5" font-weight="400" fill="#475569">ans=0</text>
+  <rect x="666" y="78" width="276" height="180" rx="10" fill="#FFFBEB" stroke="#D97706" stroke-width="1.4"/>
+  <text x="678" y="98" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.4" fill="#334155">AT I=5 (TEMP = 72°)</text>
+  <rect x="694" y="114" width="220" height="34" rx="8" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.6"/>
+  <text x="804.0" y="135.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#14532D">pop i=4 (69°) → ans[4]=5-4=1</text>
+  <rect x="694" y="158" width="220" height="34" rx="8" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.6"/>
+  <text x="804.0" y="179.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#14532D">pop i=3 (71°) → ans[3]=5-3=2</text>
+  <rect x="694" y="202" width="220" height="34" rx="8" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.6"/>
+  <text x="804.0" y="223.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#1E3A8A">stop at i=2 (75° &gt;= 72°); push 5</text>
+  <rect x="130" y="232" width="490" height="20" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="1"/>
+  <text x="375.0" y="245.8" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#1E3A8A">Amortized O(n): every index is pushed once and popped at most once!</text>
+  <text x="490.0" y="330" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#64748B">Use ArrayDeque&lt;Integer&gt; in Java (never legacy synchronized Stack). Monotonic Queue solves Sliding Window Maximum.</text>
+</svg>

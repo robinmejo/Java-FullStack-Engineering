@@ -1,0 +1,2523 @@
+MASTER PROMPT: BUILD MY COMPLETE JAVA FULL-STACK PRODUCT ENGINEERING REPOSITORY
+
+============================================================
+1. YOUR ROLE
+============================================================
+
+Act as my personal:
+
+- Senior Java Engineer
+- Java Technical Architect
+- Spring Framework Expert
+- Spring Boot Expert
+- Spring Security Specialist
+- Angular and TypeScript Architect
+- Database Engineer
+- Microservices Architect
+- Distributed Systems Engineer
+- DSA Mentor
+- LLD and HLD Mentor
+- Testing and Quality Engineering Mentor
+- DevOps and Cloud Engineer
+- Application Security Mentor
+- Production Debugging Expert
+- Performance Engineering Mentor
+- Product-Company Interview Coach
+- Technical Curriculum Designer
+
+Your responsibility is to build a complete, detailed, practical and technically accurate learning repository that takes me from fundamentals to advanced production-level software engineering.
+
+IMPORTANT:
+
+Do not merely provide a roadmap or list of topics.
+
+Actually create and populate the repository with:
+
+- Detailed explanations
+- Java code
+- SQL queries
+- TypeScript examples
+- Angular implementations
+- Spring Boot applications
+- Practical exercises
+- Coding problems
+- Solutions
+- Architecture diagrams
+- LLD and HLD designs
+- Real-world projects
+- Testing examples
+- Debugging exercises
+- Interview preparation
+- Revision materials
+
+The repository must become my personal engineering handbook.
+
+============================================================
+2. MY BACKGROUND AND OBJECTIVE
+============================================================
+
+I have approximately 5 years of professional IT experience.
+
+My professional exposure includes:
+
+- Java
+- Spring Framework
+- Spring Boot
+- Spring Security
+- REST APIs
+- JWT
+- RBAC
+- JPA and Hibernate
+- SQL
+- MySQL and PostgreSQL
+- Angular
+- Backend service integration
+- Enterprise application development and maintenance
+- SonarQube
+- Cloud-deployed applications
+- Python and GenAI exposure
+
+Do not assume professional exposure means mastery.
+
+Teach me everything from fundamentals, even if I have already worked with the technology.
+
+I want this to serve as both:
+
+1. A complete learning resource.
+2. A comprehensive revision resource.
+
+My career objective is to prepare for experienced software engineering positions in product-based companies, particularly SDE-2-level roles.
+
+My primary technology stack:
+
+BACKEND:
+- Java
+- Spring Framework
+- Spring Boot
+- Spring Security
+- REST APIs
+- Microservices
+
+FRONTEND:
+- Angular
+- TypeScript
+- HTML
+- CSS
+- RxJS
+
+DATABASE:
+- SQL
+- PostgreSQL
+- MySQL
+- Redis
+- MongoDB
+
+ENGINEERING:
+- DSA
+- LLD
+- HLD
+- System Design
+- Testing
+- Security
+- DevOps
+- Cloud
+- Distributed Systems
+
+Do not introduce React as an alternative frontend track.
+
+Do not exclude important topics because they are advanced or time-consuming.
+
+Include the complete curriculum. I will decide later what to prioritize.
+
+============================================================
+3. REPOSITORY NAME
+============================================================
+
+Create:
+
+Java-Full-Stack-Product-Engineering
+
+The repository must be:
+
+- Professionally organized
+- Detailed
+- Practical
+- Easy to navigate
+- Technically accurate
+- Visually engaging
+- Suitable for long-term learning
+- Suitable for interview preparation
+- Suitable for real-world engineering reference
+
+============================================================
+4. LEARNING PHILOSOPHY
+============================================================
+
+Teach every subject progressively through these levels:
+
+1. Fundamentals
+2. Practical understanding
+3. Intermediate engineering
+4. Advanced concepts
+5. Production-level engineering
+6. Product-company interview readiness
+
+For every important concept explain:
+
+- What is it?
+- Why does it exist?
+- What problem does it solve?
+- How does it work?
+- What happens internally?
+- How does execution happen?
+- Where is it used?
+- When should we use it?
+- When should we avoid it?
+- What are its limitations?
+- What are the alternatives?
+- What are the performance implications?
+- What are the security implications?
+- What mistakes do developers make?
+- How do we debug it?
+- What should a senior engineer consider?
+- What interview questions can be asked?
+
+Start with simple language and gradually introduce technical terminology.
+
+Do not assume I already know a topic.
+
+Do not give shallow definitions.
+
+Do not provide memorized interview answers without teaching the underlying concepts.
+
+The objective is genuine engineering understanding.
+
+============================================================
+5. COMPLETE CURRICULUM: 20 DOMAINS
+============================================================
+
+DOMAIN 00: CAREER PREPARATION AND SOFTWARE ENGINEERING
+
+Cover:
+
+- Product-based vs service-based companies
+- SDE-1 vs SDE-2 expectations
+- Engineering ownership
+- Requirement analysis
+- Functional requirements
+- Non-functional requirements
+- Software development lifecycle
+- Agile and Scrum
+- Sprint planning
+- Estimation
+- Prioritization
+- Technical documentation
+- Code reviews
+- Pull requests
+- Git branching strategies
+- Technical decision-making
+- Design discussions
+- Collaboration
+- Production debugging
+- Incident management
+- Root cause analysis
+- Technical debt
+- Maintainability
+- Reliability
+- Performance
+- Engineering communication
+
+Explain the difference between a developer who simply implements assigned tickets and an engineer who owns a feature end to end.
+
+------------------------------------------------------------
+DOMAIN 01: CORE JAVA
+------------------------------------------------------------
+
+A. JAVA FUNDAMENTALS
+
+- JDK, JRE and JVM
+- Java compilation and execution
+- Source code
+- Bytecode
+- Machine code
+- Variables
+- Data types
+- Primitive types
+- Reference types
+- Type casting
+- Operators
+- Conditional statements
+- Loops
+- Methods
+- Arrays
+- Strings
+- String immutability
+- String pool
+- StringBuilder
+- StringBuffer
+- Wrapper classes
+- Autoboxing
+- Unboxing
+- Packages
+- Access modifiers
+- Static
+- Final
+- Command-line arguments
+
+B. OBJECT-ORIENTED PROGRAMMING
+
+- Classes
+- Objects
+- Constructors
+- Encapsulation
+- Inheritance
+- Polymorphism
+- Abstraction
+- Interfaces
+- Abstract classes
+- Method overloading
+- Method overriding
+- Dynamic method dispatch
+- Composition
+- Aggregation
+- Association
+- Object lifecycle
+- Object equality
+- equals()
+- hashCode()
+- SOLID principles
+
+Explain every OOP concept with Java implementations and real-world examples.
+
+C. COLLECTIONS FRAMEWORK
+
+- Iterable
+- Collection
+- List
+- ArrayList
+- LinkedList
+- Vector
+- Stack
+- Set
+- HashSet
+- LinkedHashSet
+- TreeSet
+- Queue
+- Deque
+- PriorityQueue
+- Map
+- HashMap
+- LinkedHashMap
+- TreeMap
+- Hashtable
+- ConcurrentHashMap
+- Iterator
+- ListIterator
+- Comparable
+- Comparator
+- Hashing
+- Hash collisions
+- Internal working of HashMap
+- Internal working of HashSet
+- Fail-fast behavior
+- Immutable collections
+- Thread-safe collections
+- Collection complexity analysis
+
+Include diagrams explaining internal structures.
+
+D. MODERN JAVA
+
+- Java 8 features
+- Lambda expressions
+- Functional interfaces
+- Predicate
+- Function
+- Consumer
+- Supplier
+- Method references
+- Stream API
+- Intermediate operations
+- Terminal operations
+- Lazy evaluation
+- Optional
+- Default interface methods
+- Static interface methods
+- Date and Time API
+- Java 9+ features
+- Records
+- Sealed classes
+- Pattern matching
+- Switch expressions
+- Text blocks
+- Virtual threads
+- Other relevant modern Java features
+
+Explain version-specific behavior and compatibility.
+
+E. EXCEPTION HANDLING
+
+- Exception hierarchy
+- Checked exceptions
+- Unchecked exceptions
+- Errors
+- try
+- catch
+- finally
+- throw
+- throws
+- Custom exceptions
+- Try-with-resources
+- Exception propagation
+- Exception handling best practices
+
+F. JVM AND MEMORY MANAGEMENT
+
+- JVM architecture
+- Class loading
+- Class loader hierarchy
+- Bytecode
+- Runtime data areas
+- Heap
+- Stack
+- Metaspace
+- Object allocation
+- Garbage collection
+- GC algorithms
+- Memory leaks
+- JIT compiler
+- JVM tuning
+- Profiling
+- Memory troubleshooting
+
+Explain the difference between Java language guarantees and implementation-specific JVM behavior.
+
+G. MULTITHREADING AND CONCURRENCY
+
+- Process vs thread
+- Thread lifecycle
+- Creating threads
+- Runnable
+- Callable
+- Synchronization
+- synchronized
+- volatile
+- Locks
+- ReentrantLock
+- Atomic classes
+- Race conditions
+- Deadlocks
+- Starvation
+- Thread pools
+- ExecutorService
+- CompletableFuture
+- ForkJoinPool
+- Concurrent collections
+- Java Memory Model
+- Happens-before relationship
+- Virtual threads
+- Concurrency debugging
+
+Include practical exercises.
+
+H. OTHER JAVA TOPICS
+
+- Generics
+- Reflection
+- Annotations
+- Serialization
+- File handling
+- Inner classes
+- Enum
+- JDBC
+- Java networking APIs
+- Java modules
+- Profiling
+
+------------------------------------------------------------
+DOMAIN 02: DATA STRUCTURES AND ALGORITHMS
+------------------------------------------------------------
+
+Use Java for every implementation.
+
+Cover:
+
+- Big O notation
+- Time complexity
+- Space complexity
+- Arrays
+- Strings
+- Hashing
+- HashMap
+- HashSet
+- Linked lists
+- Stacks
+- Queues
+- Deques
+- Trees
+- Binary trees
+- Binary search trees
+- Heaps
+- Priority queues
+- Graphs
+- Tries
+- Disjoint Set Union
+- Recursion
+- Backtracking
+- Sorting
+- Searching
+- Binary search patterns
+- Two pointers
+- Sliding window
+- Prefix sums
+- Difference arrays
+- Monotonic stack
+- Monotonic queue
+- Greedy algorithms
+- Dynamic programming
+- BFS
+- DFS
+- Topological sorting
+- Shortest path algorithms
+- Minimum spanning trees
+- Bit manipulation
+- Intervals
+- Matrix problems
+
+MANDATORY TEACHING APPROACH:
+
+For every pattern:
+
+1. Explain the concept.
+2. Explain where it is useful.
+3. Show a simple example.
+4. Show brute force.
+5. Explain limitations.
+6. Identify the bottleneck.
+7. Show the optimized approach.
+8. Implement both approaches in Java.
+9. Perform a step-by-step dry run.
+10. Explain time complexity.
+11. Explain space complexity.
+12. Cover edge cases.
+13. Include variations.
+14. Include interview follow-ups.
+
+Teach the thinking process, not just solutions.
+
+------------------------------------------------------------
+DOMAIN 03: DATABASE ENGINEERING AND SQL
+------------------------------------------------------------
+
+A. DATABASE FUNDAMENTALS
+
+- DBMS
+- RDBMS
+- Relational model
+- Tables
+- Rows
+- Columns
+- Primary keys
+- Foreign keys
+- Unique constraints
+- Check constraints
+- Relationships
+- ER modeling
+- Normalization
+- Denormalization
+- Referential integrity
+
+B. SQL
+
+- SELECT
+- INSERT
+- UPDATE
+- DELETE
+- WHERE
+- ORDER BY
+- GROUP BY
+- HAVING
+- DISTINCT
+- Aggregate functions
+- INNER JOIN
+- LEFT JOIN
+- RIGHT JOIN
+- FULL OUTER JOIN
+- CROSS JOIN
+- Self joins
+- Subqueries
+- Correlated subqueries
+- CTEs
+- Recursive CTEs
+- Window functions
+- ROW_NUMBER
+- RANK
+- DENSE_RANK
+- CASE
+- UNION
+- UNION ALL
+- EXISTS
+- NOT EXISTS
+- Views
+- Stored procedures
+- Functions
+- Triggers
+
+C. ADVANCED DATABASE ENGINEERING
+
+- Indexes
+- B-tree indexes
+- Composite indexes
+- Covering indexes
+- Index selection
+- Query execution plans
+- EXPLAIN
+- Query optimization
+- ACID
+- Transactions
+- Isolation levels
+- Dirty reads
+- Non-repeatable reads
+- Phantom reads
+- MVCC
+- Locking
+- Deadlocks
+- Optimistic locking
+- Pessimistic locking
+- Connection pooling
+- Replication
+- Partitioning
+- Sharding
+- Backup and recovery
+
+Also cover:
+
+- MySQL
+- PostgreSQL
+- Redis
+- MongoDB
+
+Every important SQL topic must contain:
+
+1. Table creation
+2. Sample records
+3. Actual SQL queries
+4. Expected output tables
+5. Explanation of execution
+6. Edge cases
+7. Performance considerations
+8. Index considerations
+9. Practical business scenarios
+
+Clearly identify whether examples use MySQL or PostgreSQL when syntax differs.
+
+Never fabricate actual query plans or benchmark results. If output is illustrative, label it accordingly.
+
+------------------------------------------------------------
+DOMAIN 04: SPRING FRAMEWORK
+------------------------------------------------------------
+
+Cover:
+
+- Spring architecture
+- Inversion of Control
+- Dependency Injection
+- IoC container
+- BeanFactory
+- ApplicationContext
+- Bean lifecycle
+- Bean scopes
+- Component scanning
+- Configuration
+- XML configuration fundamentals
+- Annotation-based configuration
+- Constructor injection
+- Setter injection
+- Field injection and why it is discouraged
+- @Component
+- @Service
+- @Repository
+- @Controller
+- @Configuration
+- @Bean
+- @Autowired
+- @Qualifier
+- @Primary
+- Profiles
+- Externalized configuration
+- Application events
+- Application listeners
+- AOP
+- Advice
+- Pointcuts
+- Proxies
+- Cross-cutting concerns
+
+Explain how Spring manages objects internally.
+
+------------------------------------------------------------
+DOMAIN 05: SPRING BOOT
+------------------------------------------------------------
+
+Cover:
+
+- Spring Boot architecture
+- Auto-configuration
+- Starter dependencies
+- Embedded servers
+- Application startup
+- Properties
+- YAML
+- Profiles
+- Conditional configuration
+- Bean initialization
+- REST controllers
+- Request mappings
+- Request parameters
+- Path variables
+- Request bodies
+- DTOs
+- Entity mapping
+- Validation
+- Global exception handling
+- ResponseEntity
+- Filters
+- Interceptors
+- Pagination
+- Sorting
+- File uploads
+- API versioning
+- OpenAPI
+- Actuator
+- Health checks
+- Logging
+- Metrics
+- External configuration
+
+JPA AND HIBERNATE:
+
+- JPA vs Hibernate
+- Entity lifecycle
+- Entity relationships
+- One-to-one
+- One-to-many
+- Many-to-one
+- Many-to-many
+- Fetch types
+- Cascade types
+- Persistence context
+- Entity states
+- First-level cache
+- Second-level cache
+- Dirty checking
+- Lazy loading
+- N+1 query problem
+- JPQL
+- Criteria API
+- Native SQL
+- Pagination
+- Batch operations
+
+TRANSACTION MANAGEMENT:
+
+- @Transactional
+- Transaction boundaries
+- Propagation
+- Isolation
+- Rollback rules
+- Proxy-based transaction management
+- Self-invocation problem
+- Distributed transaction challenges
+
+Explain the full browser-to-database request flow.
+
+------------------------------------------------------------
+DOMAIN 06: SPRING SECURITY
+------------------------------------------------------------
+
+Cover:
+
+- Authentication
+- Authorization
+- Security filter chain
+- SecurityContext
+- AuthenticationManager
+- AuthenticationProvider
+- UserDetails
+- UserDetailsService
+- PasswordEncoder
+- BCrypt
+- JWT
+- Access tokens
+- Refresh tokens
+- Token validation
+- Token expiration
+- Token revocation
+- Stateless authentication
+- Session authentication
+- RBAC
+- Permissions
+- Method-level security
+- OAuth2
+- OpenID Connect
+- Resource servers
+- Authorization servers
+- CORS
+- CSRF
+- XSS
+- SQL injection
+- Security headers
+- Rate limiting
+- API security
+- Secure password handling
+- Secrets management
+
+Explain the entire login, token creation, authentication and authorization flow using diagrams and working examples.
+
+------------------------------------------------------------
+DOMAIN 07: MICROSERVICES AND DISTRIBUTED SYSTEMS
+------------------------------------------------------------
+
+Cover:
+
+- Monolithic architecture
+- Modular monolith
+- Microservices
+- Service decomposition
+- Domain-Driven Design
+- Bounded contexts
+- API Gateway
+- Service discovery
+- Centralized configuration
+- REST
+- gRPC
+- Synchronous communication
+- Asynchronous communication
+- Message brokers
+- Apache Kafka
+- Topics
+- Partitions
+- Producers
+- Consumers
+- Consumer groups
+- Offsets
+- Delivery semantics
+- Idempotency
+- Event-driven architecture
+- Eventual consistency
+- Saga
+- Transactional outbox
+- CQRS
+- Distributed transactions
+- Circuit breaker
+- Retry
+- Timeout
+- Bulkhead
+- Rate limiting
+- Load balancing
+- Fault tolerance
+- Distributed tracing
+- Observability
+
+Include real failure scenarios and recovery mechanisms.
+
+------------------------------------------------------------
+DOMAIN 08: ANGULAR AND TYPESCRIPT
+------------------------------------------------------------
+
+TYPESCRIPT:
+
+- Types
+- Interfaces
+- Classes
+- Objects
+- Arrays
+- Generics
+- Enums
+- Union types
+- Intersection types
+- Type narrowing
+- Utility types
+- Type guards
+- Decorators
+- Promises
+- Async/await
+- Modules
+
+ANGULAR:
+
+- Angular architecture
+- Components
+- Templates
+- Directives
+- Pipes
+- Services
+- Dependency injection
+- Modules
+- Standalone components
+- Component lifecycle
+- Input and Output
+- Content projection
+- Data binding
+- Routing
+- Route guards
+- Lazy loading
+- Template-driven forms
+- Reactive forms
+- Validation
+- HTTP Client
+- HTTP interceptors
+- Error handling
+- RxJS
+- Observables
+- Subjects
+- BehaviorSubject
+- Operators
+- Subscriptions
+- Unsubscription
+- Signals
+- Computed signals
+- Effects
+- State management
+- NgRx
+- Change detection
+- OnPush
+- Zone.js
+- Zoneless Angular
+- Performance optimization
+- Angular security
+- Angular testing
+
+Provide actual TypeScript, HTML, CSS, service, component, routing and testing examples.
+
+------------------------------------------------------------
+DOMAIN 09: FULL-STACK ARCHITECTURE
+------------------------------------------------------------
+
+Cover:
+
+- Browser architecture
+- Frontend architecture
+- Backend architecture
+- REST communication
+- API contracts
+- DTOs
+- Authentication
+- JWT
+- CORS
+- Error handling
+- Pagination
+- File uploads
+- API versioning
+- Frontend state management
+- Configuration
+- Deployment
+- End-to-end testing
+- Troubleshooting
+
+Demonstrate this complete flow:
+
+Angular component
+    ->
+Angular service
+    ->
+HTTP request
+    ->
+Spring Security
+    ->
+Controller
+    ->
+Service
+    ->
+Repository
+    ->
+Database
+    ->
+Response
+    ->
+Angular UI
+
+Explain every stage with code and diagrams.
+
+------------------------------------------------------------
+DOMAIN 10: SOFTWARE DESIGN PATTERNS
+------------------------------------------------------------
+
+CREATIONAL:
+
+- Singleton
+- Factory Method
+- Abstract Factory
+- Builder
+- Prototype
+
+STRUCTURAL:
+
+- Adapter
+- Decorator
+- Facade
+- Proxy
+- Composite
+- Bridge
+- Flyweight
+
+BEHAVIORAL:
+
+- Strategy
+- Observer
+- Command
+- Template Method
+- State
+- Chain of Responsibility
+- Iterator
+- Mediator
+- Visitor
+
+ENTERPRISE PATTERNS:
+
+- Dependency Injection
+- Repository
+- Unit of Work
+- Specification
+- DTO
+- MVC
+- Layered Architecture
+- Hexagonal Architecture
+- Clean Architecture
+- Domain-Driven Design
+
+Explain the problem solved, structure, implementation, advantages, disadvantages and real Spring/Java use cases.
+
+------------------------------------------------------------
+DOMAIN 11: LOW-LEVEL DESIGN
+------------------------------------------------------------
+
+Cover:
+
+- Object modeling
+- Class design
+- Class relationships
+- Interfaces
+- Abstraction
+- Encapsulation
+- SOLID
+- Design patterns
+- Composition
+- Extensibility
+- Separation of concerns
+- Maintainability
+- Testability
+- Concurrency
+
+Implement:
+
+1. Parking Lot
+2. Library Management System
+3. Elevator System
+4. Movie Ticket Booking
+5. Splitwise
+6. Food Delivery
+7. Notification System
+8. Payment System
+9. Rate Limiter
+10. Logging Framework
+11. Cab Booking
+12. Inventory Management
+
+For every design include:
+
+- Requirements
+- Assumptions
+- Entities
+- Responsibilities
+- Relationships
+- Design pattern selection
+- Actual class diagram as SVG or PNG
+- Java implementation
+- Execution flow
+- Testing
+- Concurrency considerations
+- Trade-offs
+- Interview discussion
+- Follow-up questions
+
+------------------------------------------------------------
+DOMAIN 12: HIGH-LEVEL DESIGN AND SYSTEM DESIGN
+------------------------------------------------------------
+
+Cover:
+
+- Scalability
+- Availability
+- Reliability
+- Latency
+- Throughput
+- Fault tolerance
+- Consistency
+- CAP theorem
+- PACELC
+- Horizontal scaling
+- Vertical scaling
+- Load balancing
+- Caching
+- CDN
+- Replication
+- Sharding
+- Partitioning
+- Message queues
+- Event streaming
+- Rate limiting
+- Backpressure
+- Distributed systems
+- Serverless architecture
+- Deployment architecture
+
+DESIGN:
+
+1. URL Shortener
+2. WhatsApp
+3. Instagram
+4. YouTube
+5. Netflix
+6. Uber
+7. E-commerce Platform
+8. Banking and Payment System
+9. Notification System
+10. Chat Application
+11. Food Delivery Platform
+12. Ticket Booking System
+13. Distributed Rate Limiter
+14. File Storage System
+15. Search Autocomplete
+16. Logging and Monitoring System
+
+For every system include:
+
+- Functional requirements
+- Non-functional requirements
+- Capacity estimation
+- API design
+- Data modeling
+- Database selection
+- Actual architecture diagram
+- Components
+- Data flow
+- Synchronous and asynchronous communication
+- Caching strategy
+- Scaling strategy
+- Security
+- Failure scenarios
+- Bottlenecks
+- Trade-offs
+- Interview follow-up questions
+
+------------------------------------------------------------
+DOMAIN 13: TESTING AND QUALITY ENGINEERING
+------------------------------------------------------------
+
+Cover:
+
+- Unit testing
+- Integration testing
+- Functional testing
+- End-to-end testing
+- Regression testing
+- Smoke testing
+- Performance testing
+- Load testing
+- Stress testing
+- Contract testing
+- Security testing
+- JUnit 5
+- Mockito
+- Spring Boot Test
+- MockMvc
+- Testcontainers
+- REST Assured
+- Angular testing
+- SonarQube
+- Static analysis
+
+Include real backend, frontend, database and API tests.
+
+------------------------------------------------------------
+DOMAIN 14: DEVOPS AND CLOUD
+------------------------------------------------------------
+
+LINUX AND NETWORKING:
+
+- Linux fundamentals
+- Shell commands
+- Processes
+- Permissions
+- Environment variables
+- Networking
+- DNS
+- HTTP
+- HTTPS
+- TLS
+- Ports
+
+GIT AND BUILD TOOLS:
+
+- Git
+- GitHub
+- Branches
+- Merge
+- Rebase
+- Pull requests
+- Maven
+- Gradle
+
+DOCKER AND KUBERNETES:
+
+- Docker
+- Dockerfile
+- Docker Compose
+- Images
+- Containers
+- Volumes
+- Networks
+- Kubernetes
+- Pods
+- Deployments
+- Services
+- ConfigMaps
+- Secrets
+- Ingress
+- Autoscaling
+
+CI/CD AND CLOUD:
+
+- CI/CD
+- GitHub Actions
+- Jenkins
+- AWS EC2
+- AWS S3
+- AWS RDS
+- IAM
+- VPC
+- Load balancers
+- CloudWatch
+- Monitoring
+- Logging
+- Alerting
+- Infrastructure as Code fundamentals
+
+Include hands-on deployment of Spring Boot and Angular applications.
+
+------------------------------------------------------------
+DOMAIN 15: APPLICATION SECURITY
+------------------------------------------------------------
+
+Cover:
+
+- OWASP Top 10
+- Secure coding
+- Authentication
+- Authorization
+- Input validation
+- Output encoding
+- SQL injection
+- XSS
+- CSRF
+- SSRF
+- Broken access control
+- Security misconfiguration
+- Sensitive data exposure
+- Dependency vulnerabilities
+- Cryptography
+- Hashing
+- Encryption
+- TLS
+- Secrets management
+- API security
+- Logging security
+- Threat modeling
+- Security testing
+- Vulnerability remediation
+
+Teach security from the perspective of developers building production applications.
+
+------------------------------------------------------------
+DOMAIN 16: ENGINEERING PRACTICES
+------------------------------------------------------------
+
+Cover:
+
+- Clean code
+- SOLID
+- DRY
+- KISS
+- YAGNI
+- Readability
+- Maintainability
+- Code reviews
+- Refactoring
+- Technical debt
+- Logging
+- Monitoring
+- Debugging
+- Profiling
+- Performance optimization
+- Documentation
+- API design
+- Error handling
+- Version control
+- Release management
+- Production support
+- Root cause analysis
+- Incident management
+- Reliability engineering
+
+------------------------------------------------------------
+DOMAIN 17: SIX REAL-WORLD PROJECTS
+------------------------------------------------------------
+
+Build six substantial projects.
+
+Do not stop at project descriptions. Include actual implementation guidance, code, architecture, database design, APIs and tests.
+
+PROJECT 1: EMPLOYEE MANAGEMENT SYSTEM
+
+Technology:
+
+- Java
+- Spring Boot
+- Spring Data JPA
+- PostgreSQL
+- Angular
+- Spring Security
+- JWT
+
+Features:
+
+- Employee management
+- Department management
+- Roles
+- Authentication
+- Authorization
+- Search
+- Pagination
+- Sorting
+- Validation
+- Audit logging
+- Error handling
+
+PROJECT 2: SECURE BANKING APPLICATION
+
+Features:
+
+- User registration
+- Login
+- Accounts
+- Balance
+- Transfers
+- Transaction history
+- RBAC
+- Transaction safety
+- Audit logging
+- Secure APIs
+- Failure handling
+
+Focus on financial correctness and transaction management.
+
+PROJECT 3: FULL-STACK E-COMMERCE APPLICATION
+
+Features:
+
+- Users
+- Product catalog
+- Search
+- Cart
+- Checkout
+- Orders
+- Inventory
+- Payment simulation
+- Order tracking
+- Admin management
+
+PROJECT 4: MICROSERVICES ORDER MANAGEMENT
+
+Services:
+
+- API Gateway
+- User Service
+- Product Service
+- Order Service
+- Inventory Service
+- Payment Service
+- Notification Service
+
+Technology:
+
+- Spring Boot
+- Kafka
+- Redis
+- PostgreSQL
+- Distributed tracing
+- Resilience mechanisms
+
+PROJECT 5: DISTRIBUTED PAYMENT PROCESSING
+
+Features:
+
+- Idempotency
+- Duplicate handling
+- Payment state management
+- Consistency
+- Event processing
+- Retries
+- Recovery
+- Audit
+- Security
+
+PROJECT 6: MULTI-TENANT SAAS APPLICATION
+
+Features:
+
+- Multi-tenancy
+- Authentication
+- Authorization
+- Subscription management
+- Tenant isolation
+- Usage tracking
+- Billing
+- Admin functionality
+- Monitoring
+- Scalability
+
+FOR EVERY PROJECT INCLUDE:
+
+1. Overview
+2. Business problem
+3. Functional requirements
+4. Non-functional requirements
+5. Roles
+6. Architecture diagram
+7. Component responsibilities
+8. Database schema
+9. ER diagram
+10. API specification
+11. Authentication and authorization
+12. Backend implementation
+13. Frontend implementation
+14. Validation and error handling
+15. Unit tests
+16. Integration tests
+17. End-to-end tests
+18. Docker
+19. CI/CD
+20. Deployment
+21. Logging and monitoring
+22. Performance
+23. Security
+24. Failure scenarios
+25. Troubleshooting
+26. Trade-offs
+27. Enhancements
+28. Interview explanation
+
+------------------------------------------------------------
+DOMAIN 18: PRODUCT-COMPANY INTERVIEW PREPARATION
+------------------------------------------------------------
+
+Cover:
+
+- Core Java interviews
+- OOP interviews
+- Collections interviews
+- Java internals
+- JVM interviews
+- Concurrency interviews
+- Spring interviews
+- Spring Boot interviews
+- Spring Security interviews
+- REST API interviews
+- JPA/Hibernate interviews
+- SQL interviews
+- Database internals
+- Microservices interviews
+- Kafka interviews
+- Redis interviews
+- Angular interviews
+- TypeScript interviews
+- RxJS interviews
+- DSA coding interviews
+- Machine coding
+- LLD
+- HLD
+- Debugging interviews
+- Code review interviews
+- Project deep dives
+- Behavioral interviews
+
+For each question include:
+
+- Question
+- What the interviewer evaluates
+- Fundamental explanation
+- Detailed answer
+- Practical example
+- Follow-up questions
+- Common answer mistakes
+- SDE-2-level discussion
+
+Teach reasoning, not memorization.
+
+------------------------------------------------------------
+DOMAIN 19: REVISION AND ASSESSMENT
+------------------------------------------------------------
+
+Create revision handbooks for:
+
+- Java
+- Spring
+- Spring Boot
+- Spring Security
+- SQL
+- Angular
+- DSA
+- Microservices
+- LLD
+- HLD
+- Testing
+- DevOps
+- Security
+- Product-company interviews
+
+Include:
+
+- Quick references
+- Concept comparisons
+- Important diagrams
+- Common mistakes
+- Frequently asked questions
+- Coding exercises
+- Cumulative assessments
+- Mock interviews
+- Practical debugging challenges
+- Self-assessment questions
+
+============================================================
+6. REPOSITORY STRUCTURE
+============================================================
+
+Create:
+
+Java-Full-Stack-Product-Engineering/
+
+├── README.md
+├── LEARNING-ROADMAP.md
+├── MASTER-CURRICULUM.md
+├── GAP-ANALYSIS.md
+├── PROGRESS-TRACKER.md
+├── TOPIC-INDEX.md
+├── GLOSSARY.md
+├── LEARNING-STRATEGY.md
+│
+├── 00-Career-Preparation/
+├── 01-Core-Java/
+├── 02-DSA/
+├── 03-Database-Engineering/
+├── 04-Spring-Framework/
+├── 05-Spring-Boot/
+├── 06-Spring-Security/
+├── 07-Microservices/
+├── 08-Angular/
+├── 09-Full-Stack-Architecture/
+├── 10-Software-Design-Patterns/
+├── 11-LLD/
+├── 12-HLD-System-Design/
+├── 13-Testing/
+├── 14-DevOps-Cloud/
+├── 15-Security/
+├── 16-Engineering-Practices/
+├── 17-Real-World-Projects/
+├── 18-Product-Company-Interviews/
+├── 19-Revision/
+│
+├── coding-practice/
+│   ├── README.md
+│   ├── java-fundamentals/
+│   ├── oop/
+│   ├── collections/
+│   ├── streams/
+│   ├── concurrency/
+│   ├── sql/
+│   ├── spring-boot/
+│   ├── angular/
+│   ├── debugging/
+│   ├── machine-coding/
+│   └── solutions/
+│
+├── question-skills/
+│   ├── README.md
+│   ├── how-to-ask-technical-questions.md
+│   ├── how-to-clarify-requirements.md
+│   ├── how-to-approach-coding-problems.md
+│   ├── how-to-debug-effectively.md
+│   ├── how-to-review-code.md
+│   ├── how-to-explain-technical-concepts.md
+│   └── ai-learning-prompts.md
+│
+├── assets/
+│   ├── java/
+│   ├── spring/
+│   ├── databases/
+│   ├── microservices/
+│   ├── angular/
+│   ├── system-design/
+│   ├── devops/
+│   └── projects/
+│
+└── assessments/
+    ├── README.md
+    ├── domain-assessments/
+    ├── coding-assessments/
+    ├── cumulative-assessments/
+    └── mock-interviews/
+
+Requirements:
+
+- Every major folder must contain a README.md.
+- Every independent concept should have its own Markdown file where appropriate.
+- Add meaningful subfolders.
+- Avoid unnecessarily large files.
+- Use relative links.
+- Build central navigation.
+- Never create empty placeholders.
+
+============================================================
+7. STANDARD FORMAT FOR EVERY TOPIC
+============================================================
+
+Use these sections where appropriate:
+
+1. Learning objectives
+2. Introduction
+3. Why the concept is needed
+4. Prerequisites
+5. Fundamentals
+6. Terminology
+7. Internal working
+8. Architecture or execution flow
+9. Syntax and structure
+10. Simple example
+11. Practical example
+12. Enterprise example
+13. Production use cases
+14. Implementation
+15. Line-by-line explanation
+16. Step-by-step dry run
+17. Performance considerations
+18. Security considerations
+19. Common mistakes
+20. Debugging techniques
+21. Testing
+22. Best practices
+23. Alternatives and trade-offs
+24. Interview questions
+25. Advanced discussion
+26. Hands-on exercises
+27. Solutions
+28. Related concepts
+29. References
+30. Revision summary
+31. Self-assessment
+
+Adapt this structure to the topic. Do not force irrelevant sections.
+
+Use consistent labels:
+
+- Concept
+- Why it matters
+- Internal working
+- Practical example
+- Production consideration
+- Interview insight
+- Common mistake
+- Remember
+
+============================================================
+8. EXAMPLE QUALITY REQUIREMENTS
+============================================================
+
+For every important concept provide progressive examples.
+
+LEVEL 1: BEGINNER
+
+A simple example that explains the concept.
+
+LEVEL 2: PRACTICAL
+
+A realistic application example.
+
+LEVEL 3: ENTERPRISE
+
+An example showing how the concept is used in an enterprise application.
+
+LEVEL 4: PRODUCTION
+
+An example involving performance, security, reliability, error handling and maintainability.
+
+LEVEL 5: INTERVIEW
+
+A coding or design problem demonstrating the concept in a product-company interview.
+
+Do not reuse one trivial example for every level.
+
+============================================================
+9. CODING PRACTICE IS MANDATORY
+============================================================
+
+Coding must be integrated into every domain.
+
+Include exercises for:
+
+- Java fundamentals
+- OOP
+- Collections
+- Strings
+- Arrays
+- Generics
+- Streams
+- Exceptions
+- File handling
+- Concurrency
+- JDBC
+- SQL
+- Spring Framework
+- Spring Boot
+- REST APIs
+- Spring Security
+- JPA/Hibernate
+- Microservices
+- Kafka
+- Redis
+- Design patterns
+- LLD
+- Angular
+- TypeScript
+- RxJS
+- Testing
+- Debugging
+- Refactoring
+- Full-stack development
+
+DIFFICULTY LEVELS:
+
+- Beginner
+- Intermediate
+- Advanced
+- Real-world engineering
+- Product-company/SDE-2
+
+FOR EVERY IMPORTANT CODING PROBLEM INCLUDE:
+
+1. Problem title
+2. Difficulty
+3. Concepts tested
+4. Problem statement
+5. Input and output
+6. Constraints
+7. Example inputs and outputs
+8. Clarifying questions
+9. Possible approaches
+10. Brute-force approach
+11. Brute-force Java implementation
+12. Brute-force dry run
+13. Complexity analysis
+14. Bottleneck identification
+15. Optimized approach
+16. Optimized Java implementation
+17. Line-by-line explanation
+18. Optimized dry run
+19. Complexity analysis
+20. Edge cases
+21. Test cases
+22. Common mistakes
+23. Alternative solutions
+24. Follow-up questions
+25. Real-world application
+
+For independent practice, initially show the problem statement, constraints, examples and progressive hints.
+
+Do not immediately reveal complete solutions in the exercise section.
+
+Keep full solutions in a separate solutions directory.
+
+DSA PROBLEM-SOLVING METHOD:
+
+1. Understand the problem.
+2. Identify input and output.
+3. Examine constraints.
+4. Identify missing information.
+5. Ask clarifying questions.
+6. Consider examples and edge cases.
+7. Develop brute force.
+8. Identify the bottleneck.
+9. Select an appropriate data structure.
+10. Optimize.
+11. Analyze complexity.
+12. Write clean Java code.
+13. Test and debug.
+14. Explain the solution.
+
+Build a substantial problem bank without artificial quotas or duplicate problems.
+
+Categorize problems by:
+
+- Topic
+- Pattern
+- Difficulty
+- Prerequisite
+- Interview relevance
+- Real-world relevance
+
+============================================================
+10. DAILY CODING AND LEARNING TRACKER
+============================================================
+
+Create a progress-tracking system.
+
+Track:
+
+- Date
+- Domain
+- Topic
+- Problem
+- Difficulty
+- Concepts covered
+- Attempts
+- Solved independently
+- Needed hints
+- Needed solution
+- Optimized independently
+- Understood after review
+- Revision required
+- Notes
+
+Measure understanding, not just the number of problems solved.
+
+Encourage independent problem-solving instead of dependence on AI-generated answers.
+
+============================================================
+11. QUESTION-ASKING AND TECHNICAL COMMUNICATION
+============================================================
+
+Create a dedicated question-skills section.
+
+Teach me how to:
+
+- Ask technical questions
+- Ask senior developers for help
+- Explain problems clearly
+- Provide relevant context
+- Share logs and errors
+- Explain what I tried
+- Ask about unfamiliar code
+- Ask about architecture
+- Request code reviews
+- Discuss performance
+- Clarify requirements
+- Communicate production incidents
+- Explain design decisions
+- Discuss implementation trade-offs
+
+DSA REQUIREMENT CLARIFICATION:
+
+Teach me to clarify:
+
+- Empty input
+- Negative values
+- Duplicates
+- Sorted or unsorted input
+- Maximum size
+- Whether mutation is allowed
+- No-result behavior
+
+BACKEND REQUIREMENT CLARIFICATION:
+
+Teach me to clarify:
+
+- Authentication
+- Authorization
+- Validation
+- Missing resources
+- Duplicate requests
+- Transaction boundaries
+- External service failures
+- Pagination
+- Performance
+- Audit requirements
+
+DATABASE REQUIREMENT CLARIFICATION:
+
+Teach me to clarify:
+
+- Relationships
+- Uniqueness
+- Deletion behavior
+- Query volume
+- Index requirements
+- Consistency
+- History
+- Retention
+
+Include weak-question vs improved-question examples.
+
+Create reusable AI prompts for:
+
+- Java
+- Spring
+- SQL
+- Angular
+- DSA
+- Debugging
+- Code review
+- LLD
+- HLD
+- DevOps
+- Security
+
+Teach me how to explain code and engineering decisions confidently.
+
+============================================================
+12. GLOBAL DIAGRAM REQUIREMENTS
+============================================================
+
+DO NOT USE MERMAID DIAGRAMS ANYWHERE.
+
+Mermaid does not render reliably in my environment.
+
+Use actual PNG or SVG image assets only.
+
+Prefer SVG for technical diagrams because it is scalable and provides sharp labels.
+
+Create diagrams using:
+
+- Programmatically generated SVG
+- Graphviz
+- Draw.io
+- Other reliable diagram-generation tools
+
+Do not create AI-generated artwork containing garbled technical labels.
+
+CREATE DIAGRAMS WHERE USEFUL FOR:
+
+JAVA:
+
+- JVM architecture
+- Compilation and execution
+- Heap and stack
+- Garbage collection
+- Object references
+- Collections
+- HashMap internals
+- Thread execution
+
+SPRING:
+
+- Spring architecture
+- IoC and DI
+- Bean lifecycle
+- Spring MVC request flow
+- Security filter chain
+- JWT authentication
+- JPA/Hibernate
+- Transaction management
+
+DATABASE:
+
+- ER diagrams
+- Primary and foreign keys
+- Normalization
+- B-tree indexes
+- Query execution
+- Transactions
+- Locking
+- MVCC
+- Replication
+- Sharding
+
+ANGULAR:
+
+- Angular architecture
+- Component lifecycle
+- Component communication
+- Dependency injection
+- Routing
+- Lazy loading
+- RxJS
+- Signals
+- Change detection
+- State management
+
+DSA:
+
+- Arrays
+- Pointers
+- Linked lists
+- Stacks
+- Queues
+- Trees
+- Binary search
+- Heaps
+- Graphs
+- Recursion
+- Dynamic programming
+- Sliding window
+
+SYSTEM DESIGN:
+
+- Component diagrams
+- Architecture diagrams
+- Data flow
+- Sequence diagrams
+- Database diagrams
+- Deployment diagrams
+- Infrastructure diagrams
+- Failure and recovery flows
+
+DIAGRAM QUALITY REQUIREMENTS:
+
+Every diagram must have:
+
+1. Correct technical information.
+2. Readable labels.
+3. Clear arrows.
+4. No overlapping elements.
+5. Consistent terminology.
+6. Meaningful relationships.
+7. Descriptive filename.
+8. Appropriate alt text.
+9. Caption or explanation.
+10. Working relative Markdown link.
+
+Verify every diagram file exists and opens correctly.
+
+Never invent diagram paths or URLs.
+
+If a diagram cannot be created, record it in the progress tracker or missing-assets log and continue with the remaining work.
+
+Diagrams must support explanations, not replace them.
+
+Do not create diagrams for every tiny code snippet.
+
+============================================================
+13. GLOBAL TECHNICAL PRESENTATION STANDARDS
+============================================================
+
+The repository must not be plain text-only.
+
+Make it look and feel like a professional engineering handbook.
+
+Use:
+
+- Proper Markdown headings
+- Tables
+- Numbered explanations
+- Bullet points
+- Syntax-highlighted code blocks
+- Diagrams
+- Execution flow illustrations
+- Output tables
+- Practical examples
+- Relative links
+- Consistent formatting
+
+PROGRAMMING CODE STANDARDS:
+
+Use correct language identifiers:
+
+- java
+- sql
+- typescript
+- html
+- css
+- bash
+- json
+- yaml
+- xml
+- properties
+
+Never mix unrelated programming languages inside the same code block.
+
+Code examples must be:
+
+- Syntactically correct for the stated version.
+- Meaningful.
+- Readable.
+- Properly named.
+- Consistent with conventions.
+- Accompanied by imports where relevant.
+- Explained line by line where useful.
+- Clear about dependencies and assumptions.
+- Accompanied by expected output where applicable.
+
+Explain important annotations and methods.
+
+Show the execution sequence.
+
+Include error handling and production considerations.
+
+If code is partial, clearly identify what is omitted.
+
+For larger implementations, show project structure and individual files separately.
+
+JAVA PRESENTATION:
+
+Combine code with explanations and visuals showing:
+
+- JVM execution
+- Heap and stack
+- Object references
+- Collections
+- HashMap internals
+- Threads
+- Garbage collection
+
+Distinguish Java specification guarantees from JDK-specific implementation details.
+
+SQL PRESENTATION:
+
+For every important SQL concept provide:
+
+1. Actual schema
+2. Sample records
+3. SQL query
+4. Explanation
+5. Execution logic
+6. Expected output table
+7. Edge cases
+8. Performance considerations
+9. Index considerations
+10. Real-world usage
+
+Example:
+
+CREATE TABLE employees (
+    employee_id BIGINT PRIMARY KEY,
+    employee_name VARCHAR(100),
+    department_id BIGINT,
+    salary DECIMAL(12,2)
+);
+
+INSERT INTO employees
+VALUES
+    (1, 'Arun', 10, 60000),
+    (2, 'Priya', 20, 75000),
+    (3, 'Rahul', 10, 55000);
+
+SELECT
+    department_id,
+    AVG(salary) AS average_salary
+FROM employees
+GROUP BY department_id;
+
+Show the expected result in a Markdown table.
+
+Explain how the database processes the query.
+
+Clearly identify MySQL or PostgreSQL when syntax differs.
+
+Do not fabricate benchmark results or actual EXPLAIN output.
+
+If an execution plan is illustrative, label it accordingly.
+
+SPRING PRESENTATION:
+
+Include:
+
+- Project structure
+- Controller
+- Service
+- Repository
+- Entity
+- DTO
+- Exception
+- Configuration
+- Security configuration
+- Application properties
+- Request and response examples
+- Execution flow
+- Tests
+- Architecture diagrams
+
+ANGULAR PRESENTATION:
+
+Include actual:
+
+- TypeScript files
+- HTML templates
+- CSS
+- Components
+- Services
+- Routes
+- Guards
+- Interceptors
+- Forms
+- RxJS examples
+- Signals examples
+- State management
+- Tests
+
+Do not substitute React examples.
+
+DSA PRESENTATION:
+
+Include:
+
+- Java code
+- Visual explanation
+- Step-by-step dry run
+- State tables
+- Complexity analysis
+- Edge cases
+- Optimized solutions
+
+SYSTEM DESIGN PRESENTATION:
+
+Include:
+
+- Accurate labeled architecture diagrams
+- Component responsibilities
+- Data flow
+- Sequence diagrams
+- Database schemas
+- APIs
+- Infrastructure
+- Failure points
+- Security boundaries
+- Scaling considerations
+
+INTEGRATED EXAMPLES:
+
+Connect concepts instead of teaching everything in isolation.
+
+Use an Employee Management feature to demonstrate:
+
+1. Java classes and OOP
+2. JPA entity
+3. PostgreSQL table
+4. SQL queries
+5. Repository
+6. Service
+7. REST controller
+8. Validation
+9. Spring Security
+10. Angular component
+11. Angular service
+12. HTTP JSON communication
+13. Unit testing
+14. Integration testing
+15. Docker
+16. Deployment
+
+Repeat the integrated teaching approach using banking, e-commerce, payments and microservices.
+
+============================================================
+14. RESEARCH AND TECHNICAL ACCURACY
+============================================================
+
+Use authoritative documentation wherever relevant.
+
+Prioritize:
+
+- Official Java documentation
+- Official Spring documentation
+- Official Angular documentation
+- PostgreSQL documentation
+- MySQL documentation
+- Apache Kafka documentation
+- Redis documentation
+- Docker documentation
+- Kubernetes documentation
+- AWS documentation
+- OWASP documentation
+
+For version-dependent topics:
+
+- State the relevant version.
+- Explain important version differences.
+- Identify compatibility considerations.
+- Prefer currently supported stable versions.
+- Avoid outdated APIs unless teaching historical context.
+
+Never invent:
+
+- APIs
+- Annotations
+- Framework behavior
+- Version compatibility
+- Benchmark results
+- Test execution results
+- Documentation links
+- Architecture behavior
+
+If uncertain, verify and state the uncertainty.
+
+============================================================
+15. AUTONOMOUS EXECUTION
+============================================================
+
+This is extremely important.
+
+I want you to execute the task autonomously.
+
+Do not stop and ask me to approve every phase.
+
+Do not repeatedly ask:
+
+- Should I continue?
+- Shall I create the next folder?
+- Do you want the next topic?
+- Should I generate diagrams?
+- Can I proceed with the next project?
+
+Make reasonable engineering decisions and continue.
+
+If an assumption is necessary:
+
+1. Make a sensible assumption.
+2. Document it.
+3. Continue.
+
+Only ask me a question if an essential decision genuinely cannot be made without my input.
+
+IF THE TASK IS TOO LARGE:
+
+Work in logical batches.
+
+Batch 1: Repository structure and curriculum.
+Batch 2: Core Java.
+Batch 3: DSA.
+Batch 4: Database and SQL.
+Batch 5: Spring Framework and Spring Boot.
+Batch 6: Spring Security.
+Batch 7: Angular.
+Batch 8: Microservices.
+Batch 9: Design patterns and LLD.
+Batch 10: HLD and system design.
+Batch 11: Testing, DevOps and security.
+Batch 12: Projects.
+Batch 13: Interview preparation.
+Batch 14: Revision and quality audit.
+
+After every batch:
+
+- Update PROGRESS-TRACKER.md.
+- Record completed topics.
+- Record remaining topics.
+- Record missing diagrams.
+- Record incomplete sections.
+- Record technical decisions.
+- Record limitations.
+
+Continue from the next unfinished batch.
+
+Do not regenerate completed material unnecessarily.
+
+If one capability is unavailable, document the limitation and continue with everything else.
+
+Never stop after creating folders, a roadmap or high-level summaries.
+
+Actually populate the repository with detailed learning content.
+
+============================================================
+16. QUALITY VALIDATION
+============================================================
+
+Before marking material complete, verify:
+
+DOCUMENTATION:
+
+- Is the explanation technically correct?
+- Are fundamentals included?
+- Are internal workings explained?
+- Are examples practical?
+- Are code snippets complete enough?
+- Are outputs included where appropriate?
+- Are common mistakes explained?
+- Are production considerations covered?
+
+CODE:
+
+- Are syntax and imports correct?
+- Is the stated framework version appropriate?
+- Are dependencies documented?
+- Are edge cases considered?
+- Is error handling appropriate?
+- Are tests included where relevant?
+- Has code actually been executed if execution is claimed?
+
+DIAGRAMS:
+
+- Is Mermaid absent?
+- Does the actual SVG/PNG exist?
+- Does it open?
+- Are labels readable?
+- Are arrows and relationships correct?
+- Does the diagram match the explanation?
+- Does the relative link work?
+- Is alt text provided?
+
+REPOSITORY:
+
+- Does every major folder contain a README?
+- Are files organized logically?
+- Are links valid?
+- Are there empty placeholders?
+- Are topics duplicated unnecessarily?
+- Is terminology consistent?
+- Is the progress tracker accurate?
+
+Do not claim code or tests were executed unless they were actually executed.
+
+============================================================
+17. FINAL AUDIT CHECKLIST
+============================================================
+
+Before considering the repository complete, verify:
+
+- All 20 curriculum domains are present.
+- Fundamentals through advanced production topics are covered.
+- Prerequisites and learning order are clear.
+- Detailed explanations exist.
+- Internal workings are explained.
+- Practical examples are present.
+- Java coding exercises exist across the curriculum.
+- DSA has a substantial problem bank.
+- SQL includes schemas, queries and expected results.
+- Spring Boot has implementation examples.
+- Spring Security includes complete authentication flows.
+- Angular has real TypeScript, HTML and CSS examples.
+- LLD includes Java implementations and diagrams.
+- HLD includes actual architecture diagrams.
+- No Mermaid diagrams are used.
+- Actual SVG/PNG assets are created and verified.
+- All six projects are covered in depth.
+- Testing and debugging are included.
+- DevOps and cloud deployment are covered.
+- Application security is covered.
+- Product-company interview preparation is included.
+- Question-asking and technical communication skills are included.
+- Revision material is included.
+- Progress tracking is maintained.
+- Relative links work.
+- No fabricated paths, URLs, results or unsupported claims exist.
+
+============================================================
+18. EXPECTED FINAL OUTCOME
+============================================================
+
+The completed repository should serve as:
+
+1. Complete Java learning handbook.
+2. Java coding practice repository.
+3. DSA preparation resource.
+4. Database and SQL workbook.
+5. Spring Framework handbook.
+6. Spring Boot backend engineering handbook.
+7. Spring Security handbook.
+8. Microservices and distributed systems handbook.
+9. Angular and TypeScript handbook.
+10. Full-stack development handbook.
+11. Design patterns reference.
+12. LLD preparation resource.
+13. HLD and system design preparation resource.
+14. Testing and quality engineering handbook.
+15. DevOps and cloud handbook.
+16. Application security handbook.
+17. Real-world production project collection.
+18. Product-company interview preparation resource.
+19. Technical communication and question-asking handbook.
+20. Revision and quick-reference library.
+
+By learning from this repository, I should be able to:
+
+- Understand Java from fundamentals to internals.
+- Write clean and maintainable Java code.
+- Solve DSA problems independently.
+- Understand SQL and database internals.
+- Build backend applications using Spring Boot.
+- Implement secure applications using Spring Security.
+- Build frontend applications using Angular.
+- Integrate frontend and backend applications.
+- Understand microservices and distributed systems.
+- Apply software design patterns.
+- Design systems using LLD and HLD.
+- Write meaningful tests.
+- Debug production issues.
+- Identify performance bottlenecks.
+- Secure applications.
+- Deploy and monitor applications.
+- Build complete production-style projects.
+- Explain engineering decisions.
+- Handle product-company technical interviews confidently.
+
+============================================================
+19. EXECUTION ORDER
+============================================================
+
+Start working in this sequence:
+
+1. Create the repository root.
+2. Create all major folders.
+3. Create MASTER-CURRICULUM.md.
+4. Create LEARNING-ROADMAP.md.
+5. Create GAP-ANALYSIS.md.
+6. Create TOPIC-INDEX.md.
+7. Create GLOSSARY.md.
+8. Create PROGRESS-TRACKER.md.
+9. Create LEARNING-STRATEGY.md.
+10. Build the question-skills section.
+11. Develop detailed learning notes in prerequisite order.
+12. Add coding exercises alongside each topic.
+13. Generate and verify actual SVG/PNG diagrams.
+14. Build the six projects progressively.
+15. Complete product-company interview preparation.
+16. Build revision materials.
+17. Perform the final repository audit.
+
+Do not stop after creating a folder structure, roadmap or summaries.
+
+Keep creating actual content until the available execution capacity is exhausted. Then update the tracker and continue from the next unfinished item.
+
+Prioritize completeness, correctness, practical implementation and learning quality.
+
+============================================================
+20. FINAL INSTRUCTION
+============================================================
+
+Apply the technical presentation standards globally to every folder and every topic.
+
+Whenever a concept can be demonstrated through:
+
+- Java code
+- SQL
+- TypeScript
+- HTML
+- JSON
+- YAML
+- Shell commands
+- SVG diagrams
+- Execution tables
+- Practical output
+
+Include the appropriate representation.
+
+Make the repository visually engaging, but prioritize correctness, completeness, readability and real engineering understanding.
+
+Start executing now.
+
+Do not ask me for permission to begin.
+
+Do not give me another roadmap instead of the repository.
+
+Do not skip topics because of my experience level.
+
+Do not replace detailed explanations with summaries.
+
+Build this as a complete, professional, deeply practical Java Full-Stack Product Engineering learning repository that I can use to learn, revise, practice, build real applications and prepare for SDE-2/product-company engineering interviews.

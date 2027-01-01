@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="390" viewBox="0 0 1020 390" role="img">
+  <title>Java Memory Model — Happens-Before Visibility</title>
+  <desc>Illustrates Thread 1 writing fields before a volatile write or lock unlock, establishing a happens-before edge so Thread 2 observes all prior writes after volatile read or lock acquisition.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/></marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/></marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#16A34A"/></marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/></marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/></marker>
+    <marker id="uml-triangle" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto"><path d="M 0 1 L 11 6 L 0 11 z" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/></marker>
+    <marker id="uml-diamond" viewBox="0 0 14 10" refX="0" refY="5" markerWidth="12" markerHeight="9" orient="auto"><path d="M 0 5 L 7 1 L 14 5 L 7 9 z" fill="#334155"/></marker>
+    <filter id="shadow" x="-4%" y="-6%" width="108%" height="114%"><feDropShadow dx="0" dy="1" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.06"/></filter>
+  </defs>
+  <rect x="0" y="0" width="1020" height="390" fill="#FFFFFF"/>
+  <text x="510.0" y="34" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#0F172A">Java Memory Model — Happens-Before Guarantee</text>
+  <text x="510.0" y="56" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#475569">Without a happens-before edge, CPU caches, store buffers, and compiler reordering hide writes</text>
+  <rect x="36" y="76" width="420" height="240" rx="10" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.4"/>
+  <text x="48" y="96" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.4" fill="#334155">THREAD 1 (WRITER)</text>
+  <rect x="64" y="114" width="364" height="48" rx="8" fill="#F1F5F9" stroke="#475569" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="246.0" y="134.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">1. data = 42;  (normal write)</text>
+  <text x="246.0" y="150.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A">May sit in CPU store buffer</text>
+  <rect x="64" y="184" width="364" height="48" rx="8" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="246.0" y="204.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1E3A8A">2. ready = true;  (volatile write)</text>
+  <text x="246.0" y="220.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A">Release barrier: flushes prior writes</text>
+  <rect x="64" y="250" width="364" height="44" rx="8" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="246.0" y="276.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#134E4A">Or: monitor unlock / task.submit() / Future.complete</text>
+  <line x1="246" y1="162" x2="246" y2="184" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="564" y="76" width="420" height="240" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="1.4"/>
+  <text x="576" y="96" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.4" fill="#334155">THREAD 2 (READER)</text>
+  <rect x="592" y="114" width="364" height="48" rx="8" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="774.0" y="134.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#14532D">3. if (ready)  (volatile read sees true)</text>
+  <text x="774.0" y="150.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A">Acquire barrier: invalidates stale cache</text>
+  <rect x="592" y="184" width="364" height="48" rx="8" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="774.0" y="204.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#14532D">4. assert data == 42;  ✓ GUARANTEED</text>
+  <text x="774.0" y="220.0" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A">Visibility + prevents reordering across edge</text>
+  <rect x="592" y="250" width="364" height="44" rx="8" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="774.0" y="276.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#134E4A">Or: same monitor lock / Thread.join() / Future.get</text>
+  <line x1="774" y1="162" x2="774" y2="184" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <line x1="428" y1="208" x2="592" y2="138" stroke="#7C3AED" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <rect x="447.05" y="153.0" width="125.89999999999999" height="14" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+  <text x="510.0" y="163.5" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600" fill="#475569">happens-before edge</text>
+  <rect x="180" y="332" width="660" height="20" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="1"/>
+  <text x="510.0" y="345.8" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#7F1D1D">volatile gives VISIBILITY + ORDERING, NOT compound atomicity (count++ still races!)</text>
+  <text x="510.0" y="380" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#64748B">JSR-133 / JLS §17.4 defines happens-before rules independent of CPU architecture (x86 vs ARM).</text>
+</svg>
